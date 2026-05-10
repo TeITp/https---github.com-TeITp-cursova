@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Трансляція - Спортивний Дашборд</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="articles.js" defer></script>
+    <script src="sports-data.js" defer></script>
+    <script src="theme.js"></script>
+</head>
+<body>
+    <div class="layout-wrapper">
+        <aside class="sidebar">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-item"><i class="fa-solid fa-house nav-icon"></i><span>Головна</span></a></li>
+                <li><a href="sport.html" class="nav-item"><i class="fa-solid fa-basketball nav-icon"></i><span>Спорт</span></a></li>
+                <li><a href="live.html" class="nav-item active"><i class="fa-solid fa-play nav-icon"></i><span>Трансляції</span></a></li>
+                <li><a href="table.html" class="nav-item"><i class="fa-regular fa-calendar-days nav-icon"></i><span>Таблиця</span></a></li>
+                <li><a href="stats.html" class="nav-item"><i class="fa-solid fa-chart-simple nav-icon"></i><span>Статистика</span></a></li>
+                <li><a href="calendar.html" class="nav-item"><i class="fa-regular fa-calendar nav-icon"></i><span>Календар</span></a></li>
+                <li><a href="digest.html" class="nav-item"><i class="fa-solid fa-newspaper nav-icon"></i><span>Дайджест</span></a></li>
+                <li><a href="bookmarks.html" class="nav-item"><i class="fa-regular fa-bookmark nav-icon"></i><span>Збережене</span></a></li>
+            </ul>
+            <a href="settings.html" class="sidebar-settings">
+                <div class="settings-left"><i class="fa-solid fa-border-all nav-icon"></i><span>Вибір налаштування</span></div>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+        </aside>
+
+        <main class="main-content">
+            <header class="header white-card">
+                <nav class="top-nav">
+                    <a href="index.html" class="top-nav-active"><span>Все</span><div class="active-dot"></div></a>
+                    <a href="cricket.html">Крикет</a>
+                    <a href="football.html">Футбол</a>
+                    <a href="tennis.html">Теніс</a>
+                    <a href="golf.html">Гольф</a>
+                    <a href="volleyball.html">Волейбол</a>
+                    <a href="formula1.html">Формула 1</a>
+                    <a href="hockey.html">Хокей</a>
+                    <a href="other.html">Інше</a>
+                </nav>
+                <div class="search-box">
+                    <input type="text" placeholder="Пошук...">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                </div>
+            </header>
+
+            <a href="live.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Усі трансляції</a>
+
+            <div id="broadcast-root"></div>
+                    <!-- ============================================================
+                 ФУТЕР САЙТУ
+                 ============================================================ -->
+            <footer class="site-footer">
+                <div class="footer-grid">
+
+                    <div class="footer-col footer-about">
+                        <a href="index.html" class="footer-logo">
+                            <i class="fa-solid fa-medal"></i>
+                            <span>Спортивний Дашборд</span>
+                        </a>
+                        <p class="footer-desc">
+                            Український інформаційний хаб про світ спорту: новини, прямі трансляції,
+                            турнірні таблиці, статистика та аналітика 8 видів спорту в одному місці.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="X / Twitter" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" class="social-link" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="#" class="social-link" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Розділи</h4>
+                        <ul class="footer-list">
+                            <li><a href="index.html">Головна</a></li>
+                            <li><a href="sport.html">Спорт</a></li>
+                            <li><a href="live.html">Трансляції</a></li>
+                            <li><a href="table.html">Таблиці</a></li>
+                            <li><a href="stats.html">Статистика</a></li>
+                            <li><a href="calendar.html">Календар</a></li>
+                            <li><a href="digest.html">Дайджест</a></li>
+                            <li><a href="bookmarks.html">Збережене</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Види спорту</h4>
+                        <ul class="footer-list">
+                            <li><a href="football.html">Футбол</a></li>
+                            <li><a href="tennis.html">Теніс</a></li>
+                            <li><a href="formula1.html">Формула 1</a></li>
+                            <li><a href="hockey.html">Хокей</a></li>
+                            <li><a href="volleyball.html">Волейбол</a></li>
+                            <li><a href="golf.html">Гольф</a></li>
+                            <li><a href="cricket.html">Крикет</a></li>
+                            <li><a href="other.html">Інше</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col footer-newsletter">
+                        <h4 class="footer-title">Підпишись на дайджест</h4>
+                        <p class="footer-newsletter-desc">
+                            Найважливіше зі світу спорту — щопонеділка на пошту. Без спаму, тільки топ-новини тижня.
+                        </p>
+                        <form class="newsletter-form" id="newsletter-form" novalidate>
+                            <input type="email" name="email" placeholder="email@example.com"
+                                   class="newsletter-input" required
+                                   autocomplete="email" aria-label="Електронна пошта">
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Підписатись</span>
+                            </button>
+                            <span class="newsletter-error" id="newsletter-error" aria-live="polite"></span>
+                        </form>
+                        <div class="footer-contacts">
+                            <a href="mailto:editor@sportsdashboard.ua"><i class="fa-solid fa-envelope"></i> editor@sportsdashboard.ua</a>
+                            <a href="tel:+380441234567"><i class="fa-solid fa-phone"></i> +380 (44) 123-45-67</a>
+                            <span><i class="fa-solid fa-location-dot"></i> Україна, Львів</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <span class="footer-copy">© 2026 Спортивний Дашборд. Усі права захищено.</span>
+                    <ul class="footer-legal">
+                        <li><a href="#">Політика конфіденційності</a></li>
+                        <li><a href="#">Умови використання</a></li>
+                        <li><a href="#">Cookie-файли</a></li>
+                        <li><a href="#">Реклама</a></li>
+                    </ul>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(location.search);
+            const id = params.get('id');
+            const sportLabel = s => (window.SPORTS[s]||{}).label || s || 'Спорт';
+            const sportIcon = s => (window.SPORT_ICONS||{})[s] || 'fa-trophy';
+            const imgUrl = i => (!i ? '' : (/^(https?:|\/|\.{0,2}\/|photos\/)/.test(i) ? i : `https://images.unsplash.com/photo-${i}?q=80&w=1600&auto=format&fit=crop`));
+
+            let data;
+            if (id && window.LIVE && window.LIVE.current) {
+                data = window.LIVE.current.find(x => x.id === id);
+            }
+            if (!data) {
+                data = {
+                    sport: params.get('sport') || 'football',
+                    league: params.get('league') || '',
+                    home: params.get('home') || '',
+                    away: params.get('away') || '',
+                    score: '—',
+                    period: params.get('time') ? `Початок ${params.get('time')}` : 'Скоро',
+                    thumb: '1518604666860-9ed391f76460',
+                    viewers: '—',
+                    isUpcoming: true,
+                };
+            }
+
+            // Mock commentary based on score/period
+            const commentary = data.isUpcoming ? [
+                { t: '—', text: `Очікуємо стартового свистка. ${data.home}${data.away ? ` проти ${data.away}` : ''}.` },
+                { t: '—', text: 'Команди розминаються на полі, обмінюються технічними спробами.' },
+                { t: '—', text: 'Капітани команд проходять формальну зустріч біля центрального кола.' },
+            ] : [
+                { t: data.period, text: `${data.home} тисне на чужій половині, активно атакує по флангах.` },
+                { t: data.period, text: `Гарний удар у виконанні гравця ${data.home}, голкіпер ${data.away} зреагував.` },
+                { t: data.period, text: `${data.away} відповідає швидкою контратакою через центр поля.` },
+                { t: data.period, text: 'Глядачі підтримують команди скандуваннями, атмосфера на стадіоні розжарюється.' },
+                { t: data.period, text: 'Тренер бере коротку паузу, щоб дати тактичні вказівки.' },
+            ];
+
+            const root = document.getElementById('broadcast-root');
+            root.innerHTML = `
+                <div class="broadcast-hero" style="background-image: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.85) 100%), url('${imgUrl(data.thumb)}')">
+                    <div class="broadcast-hero-meta">
+                        <i class="fa-solid ${sportIcon(data.sport)}"></i>
+                        <span>${sportLabel(data.sport)}</span>
+                        ${data.league ? `<span class="dot-sep">•</span><span>${data.league}</span>` : ''}
+                        ${!data.isUpcoming ? '<span class="live-badge-on-card"><span class="live-pulse"></span>LIVE</span>' : '<span class="upcoming-badge">Скоро</span>'}
+                    </div>
+                    <div class="broadcast-teams">
+                        <div class="broadcast-team">${data.home || 'Команда 1'}</div>
+                        <div class="broadcast-score">${data.score || '—'}</div>
+                        <div class="broadcast-team">${data.away || 'Команда 2'}</div>
+                    </div>
+                    <div class="broadcast-period">${data.period || ''}</div>
+                    ${data.viewers && data.viewers !== '—' ? `<div class="broadcast-viewers"><i class="fa-solid fa-eye"></i> ${data.viewers} дивляться</div>` : ''}
+                </div>
+
+                <div class="broadcast-actions">
+                    <button class="bc-btn primary" id="bc-watch"><i class="fa-solid fa-play"></i> Дивитись</button>
+                    <button class="bc-btn" id="bc-notify"><i class="fa-regular fa-bell"></i> Сповістити</button>
+                    <button class="bc-btn" id="bc-save"><i class="fa-regular fa-bookmark"></i> В збережене</button>
+                    <button class="bc-btn" id="bc-share"><i class="fa-solid fa-share-nodes"></i> Поділитись</button>
+                </div>
+
+                <div class="broadcast-grid">
+                    <div class="broadcast-col-main">
+                        <div class="standings-card">
+                            <h2 class="standings-title">Хід матчу</h2>
+                            <div class="commentary-list">
+                                ${commentary.map(c => `<div class="commentary-item"><span class="commentary-time">${c.t}</span><span class="commentary-text">${c.text}</span></div>`).join('')}
+                            </div>
+                        </div>
+
+                        <div class="standings-card" style="margin-top:1rem">
+                            <h2 class="standings-title">Статистика матчу</h2>
+                            <div class="match-stats">
+                                ${[
+                                    ['Володіння',     '57%','43%'],
+                                    ['Удари',         '12','9'],
+                                    ['В створ',       '5','3'],
+                                    ['Кутові',        '6','4'],
+                                    ['Фоли',          '8','11'],
+                                    ['Жовті картки',  '1','2'],
+                                ].map(([k,a,b]) => `
+                                    <div class="match-stat-row">
+                                        <span class="ms-val">${a}</span>
+                                        <span class="ms-label">${k}</span>
+                                        <span class="ms-val">${b}</span>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="broadcast-col-side">
+                        <div class="standings-card">
+                            <h2 class="standings-title">Інформація</h2>
+                            <div class="kv-list">
+                                <div class="kv"><span>Турнір</span><b>${data.league || '—'}</b></div>
+                                <div class="kv"><span>Спорт</span><b>${sportLabel(data.sport)}</b></div>
+                                <div class="kv"><span>Стан</span><b>${data.isUpcoming ? 'Очікується' : 'Наживо'}</b></div>
+                                <div class="kv"><span>Період</span><b>${data.period || '—'}</b></div>
+                            </div>
+                        </div>
+
+                        <div class="standings-card" style="margin-top:1rem">
+                            <h2 class="standings-title">Інші трансляції</h2>
+                            <div class="other-list" id="other-list"></div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            const others = (window.LIVE.current || []).filter(x => x.id !== id).slice(0, 4);
+            const other = document.getElementById('other-list');
+            if (other) other.innerHTML = others.map(o => `
+                <a class="other-row" href="broadcast.html?id=${o.id}">
+                    <div class="other-thumb" style="background-image:url('${imgUrl(o.thumb)}')"></div>
+                    <div class="other-info">
+                        <div class="other-meta"><i class="fa-solid ${sportIcon(o.sport)}"></i> ${sportLabel(o.sport)}</div>
+                        <div class="other-title">${o.home} — ${o.away}</div>
+                        <div class="other-score">${o.score}</div>
+                    </div>
+                </a>`).join('');
+
+            // ===== Wire buttons =====
+            const broadcastId = id || ('match-' + (data.home || 'x') + '-' + (data.away || 'y') + '-' + (data.period || ''));
+            const itemBookmark = {
+                id: 'broadcast:' + broadcastId,
+                type: 'broadcast',
+                title: `${data.home || ''} — ${data.away || ''}`,
+                meta: `${sportLabel(data.sport)} • ${data.league || ''}`,
+                thumb: data.thumb,
+                url: location.pathname + location.search,
+            };
+
+            function refreshSaveBtn() {
+                const btn = document.getElementById('bc-save');
+                if (!btn) return;
+                const on = window.SD && window.SD.isBookmarked(itemBookmark.id);
+                btn.classList.toggle('active', !!on);
+                btn.innerHTML = on
+                    ? '<i class="fa-solid fa-bookmark"></i> Збережено'
+                    : '<i class="fa-regular fa-bookmark"></i> В збережене';
+            }
+            function refreshNotifyBtn() {
+                const btn = document.getElementById('bc-notify');
+                if (!btn) return;
+                const on = window.SD && window.SD.isNotifyEnabled(itemBookmark.id);
+                btn.classList.toggle('active', !!on);
+                btn.innerHTML = on
+                    ? '<i class="fa-solid fa-bell"></i> Сповіщення увімкнено'
+                    : '<i class="fa-regular fa-bell"></i> Сповістити';
+            }
+
+            const watchBtn = document.getElementById('bc-watch');
+            if (watchBtn) watchBtn.addEventListener('click', () => {
+                openWatchModal();
+            });
+
+            const notifyBtn = document.getElementById('bc-notify');
+            if (notifyBtn) notifyBtn.addEventListener('click', () => {
+                if (!window.SD) return;
+                const enabled = window.SD.toggleNotify(itemBookmark);
+                refreshNotifyBtn();
+                window.SD.toast(enabled
+                    ? `Сповіщення увімкнено: ${itemBookmark.title}`
+                    : `Сповіщення вимкнено`,
+                    enabled ? 'success' : 'info');
+            });
+
+            const saveBtn = document.getElementById('bc-save');
+            if (saveBtn) saveBtn.addEventListener('click', () => {
+                if (!window.SD) return;
+                const saved = window.SD.toggleBookmark(itemBookmark);
+                refreshSaveBtn();
+                window.SD.toast(saved
+                    ? 'Додано в «Збережене»'
+                    : 'Видалено зі «Збереженого»',
+                    saved ? 'success' : 'info');
+            });
+
+            const shareBtn = document.getElementById('bc-share');
+            if (shareBtn) shareBtn.addEventListener('click', () => {
+                if (!window.SD) return;
+                window.SD.shareItem({
+                    title: `${data.home} — ${data.away} | ${sportLabel(data.sport)}`,
+                    text: `Дивись трансляцію: ${data.home} проти ${data.away} (${data.score || data.period || ''})`,
+                    url: location.href,
+                });
+            });
+
+            refreshSaveBtn();
+            refreshNotifyBtn();
+
+            function openWatchModal() {
+                let modal = document.getElementById('bc-watch-modal');
+                if (modal) { modal.classList.add('show'); return; }
+                modal = document.createElement('div');
+                modal.id = 'bc-watch-modal';
+                modal.className = 'sd-modal';
+                modal.innerHTML = `
+                    <div class="sd-modal-backdrop"></div>
+                    <div class="sd-modal-card">
+                        <button class="sd-modal-close" aria-label="Закрити"><i class="fa-solid fa-xmark"></i></button>
+                        <div class="sd-modal-video">
+                            <div class="sd-modal-video-inner">
+                                <div class="sd-modal-spinner"><i class="fa-solid fa-circle-notch fa-spin"></i></div>
+                                <div class="sd-modal-video-msg">Готуємо потік трансляції…</div>
+                            </div>
+                        </div>
+                        <div class="sd-modal-body">
+                            <div class="sd-modal-meta">${sportLabel(data.sport)} • ${data.league || ''}</div>
+                            <div class="sd-modal-title">${data.home} <span class="live-vs">vs</span> ${data.away}</div>
+                            <div class="sd-modal-score">${data.score || '—'} <span class="live-period">${data.period || ''}</span></div>
+                            <p class="sd-modal-note">Це демо-сторінка спортивного дашборду. У продакшені тут буде live-плеєр з інтеграцією провайдера трансляцій.</p>
+                        </div>
+                    </div>
+                `;
+                document.body.appendChild(modal);
+                requestAnimationFrame(() => modal.classList.add('show'));
+                modal.querySelector('.sd-modal-backdrop').addEventListener('click', () => modal.classList.remove('show'));
+                modal.querySelector('.sd-modal-close').addEventListener('click', () => modal.classList.remove('show'));
+                document.addEventListener('keydown', function escClose(e) {
+                    if (e.key === 'Escape') {
+                        modal.classList.remove('show');
+                        document.removeEventListener('keydown', escClose);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

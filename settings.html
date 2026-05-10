@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Налаштування - Спортивний Дашборд</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="articles.js" defer></script>
+    <script src="theme.js"></script>
+</head>
+<body>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <ul class="nav-list">
+                <li>
+                    <a href="index.html" class="nav-item">
+                        <i class="fa-solid fa-house nav-icon"></i>
+                        <span>Головна</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="sport.html" class="nav-item">
+                        <i class="fa-solid fa-basketball nav-icon"></i>
+                        <span>Спорт</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="live.html" class="nav-item">
+                        <i class="fa-solid fa-play nav-icon"></i>
+                        <span>Трансляції</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="table.html" class="nav-item">
+                        <i class="fa-regular fa-calendar-days nav-icon"></i>
+                        <span>Таблиця</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="stats.html" class="nav-item">
+                        <i class="fa-solid fa-chart-simple nav-icon"></i>
+                        <span>Статистика</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="calendar.html" class="nav-item">
+                        <i class="fa-regular fa-calendar nav-icon"></i>
+                        <span>Календар</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="digest.html" class="nav-item">
+                        <i class="fa-solid fa-newspaper nav-icon"></i>
+                        <span>Дайджест</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="bookmarks.html" class="nav-item">
+                        <i class="fa-regular fa-bookmark nav-icon"></i>
+                        <span>Збережене</span>
+                    </a>
+                </li>
+            </ul>
+            <a href="settings.html" class="sidebar-settings active">
+                <div class="settings-left">
+                    <i class="fa-solid fa-border-all nav-icon"></i>
+                    <span>Вибір налаштування</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="header white-card">
+                <nav class="top-nav">
+                    <a href="index.html" class="top-nav-active">
+                        <span>Все</span>
+                        <div class="active-dot"></div>
+                    </a>
+                    <a href="cricket.html">Крикет</a>
+                    <a href="football.html">Футбол</a>
+                    <a href="tennis.html">Теніс</a>
+                    <a href="golf.html">Гольф</a>
+                    <a href="volleyball.html">Волейбол</a>
+                    <a href="formula1.html">Формула 1</a>
+                    <a href="hockey.html">Хокей</a>
+                    <a href="other.html">Інше</a>
+                </nav>
+<div class="search-box">
+    <input type="text" placeholder="Пошук...">
+    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+</div>
+            </header>
+
+            <div class="settings-wrapper">
+
+                <div class="settings-header">
+                    <h1 class="settings-page-title">Налаштування</h1>
+                    <p class="settings-page-subtitle">Керуй своїм акаунтом, конфіденційністю, виглядом сайту та сповіщеннями.</p>
+                </div>
+
+                <div class="settings-grid">
+
+                    <!-- Sidebar with categories -->
+                    <nav class="settings-nav">
+                        <a href="#profile" class="settings-nav-item active"><i class="fa-solid fa-user"></i><span>Профіль</span></a>
+                        <a href="#privacy" class="settings-nav-item"><i class="fa-solid fa-shield-halved"></i><span>Конфіденційність</span></a>
+                        <a href="#notifications" class="settings-nav-item"><i class="fa-solid fa-bell"></i><span>Сповіщення</span></a>
+                        <a href="#appearance" class="settings-nav-item"><i class="fa-solid fa-palette"></i><span>Зовнішній вигляд</span></a>
+                        <a href="#language" class="settings-nav-item"><i class="fa-solid fa-globe"></i><span>Мова та регіон</span></a>
+                        <a href="#about" class="settings-nav-item"><i class="fa-solid fa-circle-info"></i><span>Про додаток</span></a>
+                    </nav>
+
+                    <!-- Sections -->
+                    <div class="settings-content">
+
+                        <section id="profile" class="settings-card">
+                            <h2 class="settings-card-title">Профіль</h2>
+                            <p class="settings-card-desc">Інформація, яка відображається у твоєму акаунті.</p>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Ім'я користувача</label>
+                                    <span class="settings-help">Як інші бачитимуть твій профіль.</span>
+                                </div>
+                                <input type="text" class="settings-input" value="F1nn" />
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Email</label>
+                                    <span class="settings-help">Використовується для входу та відновлення пароля.</span>
+                                </div>
+                                <input type="email" class="settings-input" value="user@sportdashboard.ua" />
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Улюблений вид спорту</label>
+                                    <span class="settings-help">Цей розділ буде на головній за замовчуванням.</span>
+                                </div>
+                                <select class="settings-input">
+                                    <option>Футбол</option>
+                                    <option>Волейбол</option>
+                                    <option>Теніс</option>
+                                    <option>Баскетбол</option>
+                                    <option>Формула 1</option>
+                                    <option>Хокей</option>
+                                </select>
+                            </div>
+
+                            <div class="settings-actions">
+                                <button class="settings-btn settings-btn-primary">Зберегти зміни</button>
+                                <button class="settings-btn">Скасувати</button>
+                            </div>
+                        </section>
+
+                        <section id="privacy" class="settings-card">
+                            <h2 class="settings-card-title">Конфіденційність та дані</h2>
+                            <p class="settings-card-desc">Контролюй, як ми використовуємо твої дані.</p>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Аналітика використання</label>
+                                    <span class="settings-help">Допомагає покращувати сайт. Дані зберігаються анонімно.</span>
+                                </div>
+                                <label class="settings-toggle">
+                                    <input type="checkbox" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Персоналізована реклама</label>
+                                    <span class="settings-help">Показуємо рекламу за твоїми інтересами замість загальної.</span>
+                                </div>
+                                <label class="settings-toggle">
+                                    <input type="checkbox">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Cookie-файли третіх сторін</label>
+                                    <span class="settings-help">Партнерські сервіси (трансляції, статистика).</span>
+                                </div>
+                                <label class="settings-toggle">
+                                    <input type="checkbox" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Завантажити мої дані</label>
+                                    <span class="settings-help">Експорт усієї історії перегляду й налаштувань (JSON).</span>
+                                </div>
+                                <button class="settings-btn">Завантажити</button>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label settings-danger">Видалити акаунт</label>
+                                    <span class="settings-help">Дія незворотна. Усі дані будуть стерті назавжди.</span>
+                                </div>
+                                <button class="settings-btn settings-btn-danger">Видалити</button>
+                            </div>
+                        </section>
+
+                        <section id="notifications" class="settings-card">
+                            <h2 class="settings-card-title">Сповіщення</h2>
+                            <p class="settings-card-desc">Що тобі надсилати і як часто.</p>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Прямі трансляції</label>
+                                    <span class="settings-help">Повідомлення про початок матчів улюблених команд.</span>
+                                </div>
+                                <label class="settings-toggle">
+                                    <input type="checkbox" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Голи та результати</label>
+                                    <span class="settings-help">Push-сповіщення про забиті м'ячі та фінальні рахунки.</span>
+                                </div>
+                                <label class="settings-toggle">
+                                    <input type="checkbox" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Новини дня</label>
+                                    <span class="settings-help">Один раз на день — добірка топ-новин у пошту.</span>
+                                </div>
+                                <label class="settings-toggle">
+                                    <input type="checkbox">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Маркетингові розсилки</label>
+                                    <span class="settings-help">Промо-акції від партнерів. Можна скасувати у будь-який момент.</span>
+                                </div>
+                                <label class="settings-toggle">
+                                    <input type="checkbox">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </section>
+
+                        <section id="appearance" class="settings-card">
+                            <h2 class="settings-card-title">Зовнішній вигляд</h2>
+                            <p class="settings-card-desc">Тема, акцент та масштаб тексту.</p>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Тема</label>
+                                    <span class="settings-help">Автоматично використовується системна тема.</span>
+                                </div>
+                                <div class="settings-pills">
+                                    <button class="settings-pill" data-theme-pill="dark">Темна</button>
+                                    <button class="settings-pill" data-theme-pill="light">Світла</button>
+                                    <button class="settings-pill" data-theme-pill="system">Системна</button>
+                                </div>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Акцентний колір</label>
+                                    <span class="settings-help">Використовується в підсвічуванні активних елементів.</span>
+                                </div>
+                                <div class="settings-colors">
+                                    <button class="color-swatch" data-accent-swatch="yellow" style="background:#eab308" aria-label="Жовтий"></button>
+                                    <button class="color-swatch" data-accent-swatch="blue" style="background:#3b82f6" aria-label="Синій"></button>
+                                    <button class="color-swatch" data-accent-swatch="green" style="background:#22c55e" aria-label="Зелений"></button>
+                                    <button class="color-swatch" data-accent-swatch="red" style="background:#ef4444" aria-label="Червоний"></button>
+                                    <button class="color-swatch" data-accent-swatch="purple" style="background:#a855f7" aria-label="Фіолетовий"></button>
+                                </div>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Розмір шрифту</label>
+                                    <span class="settings-help">Допомагає краще читати у транспорті чи поза домом.</span>
+                                </div>
+                                <div class="settings-pills">
+                                    <button class="settings-pill" data-font-pill="small">A−</button>
+                                    <button class="settings-pill" data-font-pill="normal">A</button>
+                                    <button class="settings-pill" data-font-pill="large">A+</button>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section id="language" class="settings-card">
+                            <h2 class="settings-card-title">Мова та регіон</h2>
+                            <p class="settings-card-desc">Локалізація інтерфейсу та формати дати.</p>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Мова інтерфейсу</label>
+                                    <span class="settings-help">Поки доступна українська. Англійська — у розробці.</span>
+                                </div>
+                                <select class="settings-input">
+                                    <option>Українська</option>
+                                    <option disabled>English (coming soon)</option>
+                                </select>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Часовий пояс</label>
+                                    <span class="settings-help">Використовується для розкладу матчів.</span>
+                                </div>
+                                <select class="settings-input">
+                                    <option>Київ (UTC+2)</option>
+                                    <option>Лондон (UTC)</option>
+                                    <option>Берлін (UTC+1)</option>
+                                </select>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Формат дати</label>
+                                    <span class="settings-help">Як показувати дати у списках та картках.</span>
+                                </div>
+                                <div class="settings-pills">
+                                    <button class="settings-pill active">ДД.ММ.РРРР</button>
+                                    <button class="settings-pill">ММ/ДД/РРРР</button>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section id="about" class="settings-card">
+                            <h2 class="settings-card-title">Про додаток</h2>
+                            <p class="settings-card-desc">Інформація, ліцензії та підтримка.</p>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Версія</label>
+                                </div>
+                                <span class="settings-value">v 1.2.0 (2026.05)</span>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Умови використання</label>
+                                </div>
+                                <a href="#" class="settings-link">Переглянути</a>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Політика конфіденційності</label>
+                                </div>
+                                <a href="#" class="settings-link">Переглянути</a>
+                            </div>
+
+                            <div class="settings-row">
+                                <div class="settings-row-info">
+                                    <label class="settings-label">Зворотний зв'язок</label>
+                                </div>
+                                <a href="mailto:support@sportdashboard.ua" class="settings-link">support@sportdashboard.ua</a>
+                            </div>
+                        </section>
+
+                    </div>
+                </div>
+
+            </div>
+            
+                    <!-- ============================================================
+                 ФУТЕР САЙТУ
+                 ============================================================ -->
+            <footer class="site-footer">
+                <div class="footer-grid">
+
+                    <div class="footer-col footer-about">
+                        <a href="index.html" class="footer-logo">
+                            <i class="fa-solid fa-medal"></i>
+                            <span>Спортивний Дашборд</span>
+                        </a>
+                        <p class="footer-desc">
+                            Український інформаційний хаб про світ спорту: новини, прямі трансляції,
+                            турнірні таблиці, статистика та аналітика 8 видів спорту в одному місці.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="X / Twitter" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" class="social-link" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="#" class="social-link" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Розділи</h4>
+                        <ul class="footer-list">
+                            <li><a href="index.html">Головна</a></li>
+                            <li><a href="sport.html">Спорт</a></li>
+                            <li><a href="live.html">Трансляції</a></li>
+                            <li><a href="table.html">Таблиці</a></li>
+                            <li><a href="stats.html">Статистика</a></li>
+                            <li><a href="calendar.html">Календар</a></li>
+                            <li><a href="digest.html">Дайджест</a></li>
+                            <li><a href="bookmarks.html">Збережене</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Види спорту</h4>
+                        <ul class="footer-list">
+                            <li><a href="football.html">Футбол</a></li>
+                            <li><a href="tennis.html">Теніс</a></li>
+                            <li><a href="formula1.html">Формула 1</a></li>
+                            <li><a href="hockey.html">Хокей</a></li>
+                            <li><a href="volleyball.html">Волейбол</a></li>
+                            <li><a href="golf.html">Гольф</a></li>
+                            <li><a href="cricket.html">Крикет</a></li>
+                            <li><a href="other.html">Інше</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col footer-newsletter">
+                        <h4 class="footer-title">Підпишись на дайджест</h4>
+                        <p class="footer-newsletter-desc">
+                            Найважливіше зі світу спорту — щопонеділка на пошту. Без спаму, тільки топ-новини тижня.
+                        </p>
+                        <form class="newsletter-form" id="newsletter-form" novalidate>
+                            <input type="email" name="email" placeholder="email@example.com"
+                                   class="newsletter-input" required
+                                   autocomplete="email" aria-label="Електронна пошта">
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Підписатись</span>
+                            </button>
+                            <span class="newsletter-error" id="newsletter-error" aria-live="polite"></span>
+                        </form>
+                        <div class="footer-contacts">
+                            <a href="mailto:editor@sportsdashboard.ua"><i class="fa-solid fa-envelope"></i> editor@sportsdashboard.ua</a>
+                            <a href="tel:+380441234567"><i class="fa-solid fa-phone"></i> +380 (44) 123-45-67</a>
+                            <span><i class="fa-solid fa-location-dot"></i> Україна, Львів</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <span class="footer-copy">© 2026 Спортивний Дашборд. Усі права захищено.</span>
+                    <ul class="footer-legal">
+                        <li><a href="#">Політика конфіденційності</a></li>
+                        <li><a href="#">Умови використання</a></li>
+                        <li><a href="#">Cookie-файли</a></li>
+                        <li><a href="#">Реклама</a></li>
+                    </ul>
+                </div>
+            </footer>
+        </main>
+    </div>
+    <script>
+        // Settings: simple nav active state + toggle pill clicks (no real persistence)
+        document.addEventListener('DOMContentLoaded', () => {
+            // Highlight in-page nav items based on scroll
+            const navItems = document.querySelectorAll('.settings-nav-item');
+            navItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    navItems.forEach(n => n.classList.remove('active'));
+                    item.classList.add('active');
+                });
+            });
+
+            // Pill button toggling within a single group
+            document.querySelectorAll('.settings-pills').forEach(group => {
+                group.querySelectorAll('.settings-pill').forEach(pill => {
+                    pill.addEventListener('click', () => {
+                        group.querySelectorAll('.settings-pill').forEach(p => p.classList.remove('active'));
+                        pill.classList.add('active');
+                    });
+                });
+            });
+
+            // Color swatches
+            document.querySelectorAll('.settings-colors').forEach(group => {
+                group.querySelectorAll('.color-swatch').forEach(sw => {
+                    sw.addEventListener('click', () => {
+                        group.querySelectorAll('.color-swatch').forEach(s => s.classList.remove('active'));
+                        sw.classList.add('active');
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

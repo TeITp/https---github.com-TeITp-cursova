@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тижневий дайджест - Спортивний Дашборд</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="articles.js" defer></script>
+    <script src="sports-data.js" defer></script>
+    <script src="theme.js"></script>
+</head>
+<body>
+    <div class="layout-wrapper">
+        <aside class="sidebar">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-item"><i class="fa-solid fa-house nav-icon"></i><span>Головна</span></a></li>
+                <li><a href="sport.html" class="nav-item"><i class="fa-solid fa-basketball nav-icon"></i><span>Спорт</span></a></li>
+                <li><a href="live.html" class="nav-item"><i class="fa-solid fa-play nav-icon"></i><span>Трансляції</span></a></li>
+                <li><a href="table.html" class="nav-item"><i class="fa-regular fa-calendar-days nav-icon"></i><span>Таблиця</span></a></li>
+                <li><a href="stats.html" class="nav-item"><i class="fa-solid fa-chart-simple nav-icon"></i><span>Статистика</span></a></li>
+                <li><a href="calendar.html" class="nav-item"><i class="fa-regular fa-calendar nav-icon"></i><span>Календар</span></a></li>
+                <li><a href="digest.html" class="nav-item"><i class="fa-solid fa-newspaper nav-icon"></i><span>Дайджест</span></a></li>
+                <li><a href="bookmarks.html" class="nav-item"><i class="fa-regular fa-bookmark nav-icon"></i><span>Збережене</span></a></li>
+            </ul>
+            <a href="settings.html" class="sidebar-settings">
+                <div class="settings-left"><i class="fa-solid fa-border-all nav-icon"></i><span>Вибір налаштування</span></div>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+        </aside>
+
+        <main class="main-content">
+            <header class="header white-card">
+                <nav class="top-nav">
+                    <a href="index.html" class="top-nav-active"><span>Все</span><div class="active-dot"></div></a>
+                    <a href="cricket.html">Крикет</a>
+                    <a href="football.html">Футбол</a>
+                    <a href="tennis.html">Теніс</a>
+                    <a href="golf.html">Гольф</a>
+                    <a href="volleyball.html">Волейбол</a>
+                    <a href="formula1.html">Формула 1</a>
+                    <a href="hockey.html">Хокей</a>
+                    <a href="other.html">Інше</a>
+                </nav>
+                <div class="search-box">
+                    <input type="text" placeholder="Пошук...">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                </div>
+            </header>
+
+            <div id="digest-root"></div>
+
+            <script>
+                document.addEventListener('DOMContentLoaded', () => {
+                    const D = window.DIGEST;
+                    if (!D) { document.getElementById('digest-root').innerHTML = '<div class="empty-state">Дайджест недоступний.</div>'; return; }
+                    const imgUrl = (id, w=1600) => (!id ? '' : (/^(https?:|\/|\.{0,2}\/|photos\/)/.test(id) ? id : `https://images.unsplash.com/photo-${id}?q=80&w=${w}&auto=format&fit=crop`));
+                    const root = document.getElementById('digest-root');
+                    root.innerHTML = `
+                        <div class="digest-hero" style="background-image:linear-gradient(135deg, rgba(10,10,11,0.85), rgba(10,10,11,0.55)), url('${imgUrl(D.hero.image)}')">
+                            <div class="digest-hero-inner">
+                                <span class="digest-week-badge"><i class="fa-regular fa-calendar"></i> Тиждень ${D.weekRange}</span>
+                                <h1 class="digest-hero-title">${D.hero.title}</h1>
+                                <p class="digest-hero-subtitle">${D.hero.subtitle}</p>
+                                <div class="digest-hero-actions">
+                                    <button class="bc-btn primary" id="dg-share"><i class="fa-solid fa-share-nodes"></i> Поділитись</button>
+                                    <button class="bc-btn" id="dg-save"><i class="fa-regular fa-bookmark"></i> Зберегти дайджест</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <section class="sport-section">
+                            <div class="digest-stats">
+                                ${D.stats.map(s => `<div class="digest-stat"><div class="digest-stat-val">${s.value}</div><div class="digest-stat-lbl">${s.label}</div></div>`).join('')}
+                            </div>
+                        </section>
+
+                        <section class="sport-section">
+                            <div class="sport-section-head">
+                                <h2 class="sport-section-title"><i class="fa-solid fa-fire"></i> Топ-новини тижня</h2>
+                                <p class="sport-section-subtitle">5 матеріалів, які найбільше обговорювали.</p>
+                            </div>
+                            <div class="digest-stories">
+                                ${D.topStories.map((s, i) => {
+                                    const a = (window.ARTICLES || {})[s.id] || {};
+                                    const img = a.image || imgUrl('1518604666860-9ed391f76460', 800);
+                                    return `
+                                    <a class="digest-story" href="article.html?id=${s.id}">
+                                        <span class="digest-story-num">${i+1}</span>
+                                        <div class="digest-story-img" style="background-image:url('${img}')"></div>
+                                        <div class="digest-story-info">
+                                            <div class="digest-story-cat">${s.cat}</div>
+                                            <div class="digest-story-title">${s.title}</div>
+                                        </div>
+                                    </a>`;
+                                }).join('')}
+                            </div>
+                        </section>
+
+                        <section class="sport-section">
+                            <div class="digest-2col">
+                                <div class="digest-card">
+                                    <div class="digest-card-head"><i class="fa-solid fa-medal"></i> Атлет тижня</div>
+                                    <div class="digest-card-name">${D.athlete.name}</div>
+                                    <div class="digest-card-stat">${D.athlete.stat}</div>
+                                    <p class="digest-card-desc">${D.athlete.desc}</p>
+                                </div>
+                                <div class="digest-card">
+                                    <div class="digest-card-head"><i class="fa-solid fa-shield-halved"></i> Команда тижня</div>
+                                    <div class="digest-card-name">${D.team.name}</div>
+                                    <div class="digest-card-stat">${D.team.stat}</div>
+                                    <p class="digest-card-desc">${D.team.desc}</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="sport-section">
+                            <div class="sport-section-head">
+                                <h2 class="sport-section-title"><i class="fa-solid fa-hashtag"></i> Числа тижня</h2>
+                            </div>
+                            <div class="digest-numbers">
+                                ${D.numbers.map(n => `<div class="digest-num"><div class="digest-num-val">${n.value}</div><div class="digest-num-lbl">${n.label}</div></div>`).join('')}
+                            </div>
+                        </section>
+
+                        <section class="sport-section">
+                            <blockquote class="digest-quote">
+                                <i class="fa-solid fa-quote-left"></i>
+                                <p>${D.quote.text}</p>
+                                <footer>— ${D.quote.author}</footer>
+                            </blockquote>
+                        </section>
+                    `;
+
+                    // Wire actions
+                    const item = { id: 'digest:' + D.weekRange, type: 'article', title: 'Тижневий дайджест: ' + D.hero.title, meta: 'Дайджест • ' + D.weekRange, url: location.pathname };
+                    const sv = document.getElementById('dg-save');
+                    function refreshSv() {
+                        const on = window.SD && window.SD.isBookmarked(item.id);
+                        sv.classList.toggle('active', !!on);
+                        sv.innerHTML = on ? '<i class="fa-solid fa-bookmark"></i> Збережено' : '<i class="fa-regular fa-bookmark"></i> Зберегти дайджест';
+                    }
+                    if (sv) { sv.addEventListener('click', () => {
+                        const saved = window.SD.toggleBookmark(item);
+                        refreshSv();
+                        window.SD.toast(saved ? 'Дайджест збережено' : 'Видалено зі «Збереженого»', saved ? 'success' : 'info');
+                    }); refreshSv(); }
+                    const sh = document.getElementById('dg-share');
+                    if (sh) sh.addEventListener('click', () => {
+                        window.SD.shareItem({ title: 'Тижневий дайджест: ' + D.hero.title, text: D.hero.subtitle, url: location.href });
+                    });
+                });
+            </script>
+                    <!-- ============================================================
+                 ФУТЕР САЙТУ
+                 ============================================================ -->
+            <footer class="site-footer">
+                <div class="footer-grid">
+
+                    <div class="footer-col footer-about">
+                        <a href="index.html" class="footer-logo">
+                            <i class="fa-solid fa-medal"></i>
+                            <span>Спортивний Дашборд</span>
+                        </a>
+                        <p class="footer-desc">
+                            Український інформаційний хаб про світ спорту: новини, прямі трансляції,
+                            турнірні таблиці, статистика та аналітика 8 видів спорту в одному місці.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="X / Twitter" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" class="social-link" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="#" class="social-link" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Розділи</h4>
+                        <ul class="footer-list">
+                            <li><a href="index.html">Головна</a></li>
+                            <li><a href="sport.html">Спорт</a></li>
+                            <li><a href="live.html">Трансляції</a></li>
+                            <li><a href="table.html">Таблиці</a></li>
+                            <li><a href="stats.html">Статистика</a></li>
+                            <li><a href="calendar.html">Календар</a></li>
+                            <li><a href="digest.html">Дайджест</a></li>
+                            <li><a href="bookmarks.html">Збережене</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Види спорту</h4>
+                        <ul class="footer-list">
+                            <li><a href="football.html">Футбол</a></li>
+                            <li><a href="tennis.html">Теніс</a></li>
+                            <li><a href="formula1.html">Формула 1</a></li>
+                            <li><a href="hockey.html">Хокей</a></li>
+                            <li><a href="volleyball.html">Волейбол</a></li>
+                            <li><a href="golf.html">Гольф</a></li>
+                            <li><a href="cricket.html">Крикет</a></li>
+                            <li><a href="other.html">Інше</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col footer-newsletter">
+                        <h4 class="footer-title">Підпишись на дайджест</h4>
+                        <p class="footer-newsletter-desc">
+                            Найважливіше зі світу спорту — щопонеділка на пошту. Без спаму, тільки топ-новини тижня.
+                        </p>
+                        <form class="newsletter-form" id="newsletter-form" novalidate>
+                            <input type="email" name="email" placeholder="email@example.com"
+                                   class="newsletter-input" required
+                                   autocomplete="email" aria-label="Електронна пошта">
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Підписатись</span>
+                            </button>
+                            <span class="newsletter-error" id="newsletter-error" aria-live="polite"></span>
+                        </form>
+                        <div class="footer-contacts">
+                            <a href="mailto:editor@sportsdashboard.ua"><i class="fa-solid fa-envelope"></i> editor@sportsdashboard.ua</a>
+                            <a href="tel:+380441234567"><i class="fa-solid fa-phone"></i> +380 (44) 123-45-67</a>
+                            <span><i class="fa-solid fa-location-dot"></i> Україна, Львів</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <span class="footer-copy">© 2026 Спортивний Дашборд. Усі права захищено.</span>
+                    <ul class="footer-legal">
+                        <li><a href="#">Політика конфіденційності</a></li>
+                        <li><a href="#">Умови використання</a></li>
+                        <li><a href="#">Cookie-файли</a></li>
+                        <li><a href="#">Реклама</a></li>
+                    </ul>
+                </div>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>

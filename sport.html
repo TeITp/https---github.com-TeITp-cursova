@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спорт - Спортивний Дашборд</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="articles.js" defer></script>
+    <script src="sports-data.js" defer></script>
+    <script src="theme.js"></script>
+</head>
+<body>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <ul class="nav-list">
+                <li>
+                    <a href="index.html" class="nav-item">
+                        <i class="fa-solid fa-house nav-icon"></i>
+                        <span>Головна</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="sport.html" class="nav-item active">
+                        <i class="fa-solid fa-basketball nav-icon"></i>
+                        <span>Спорт</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="live.html" class="nav-item">
+                        <i class="fa-solid fa-play nav-icon"></i>
+                        <span>Трансляції</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="table.html" class="nav-item">
+                        <i class="fa-regular fa-calendar-days nav-icon"></i>
+                        <span>Таблиця</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="stats.html" class="nav-item">
+                        <i class="fa-solid fa-chart-simple nav-icon"></i>
+                        <span>Статистика</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="calendar.html" class="nav-item">
+                        <i class="fa-regular fa-calendar nav-icon"></i>
+                        <span>Календар</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="digest.html" class="nav-item">
+                        <i class="fa-solid fa-newspaper nav-icon"></i>
+                        <span>Дайджест</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="bookmarks.html" class="nav-item">
+                        <i class="fa-regular fa-bookmark nav-icon"></i>
+                        <span>Збережене</span>
+                    </a>
+                </li>
+            </ul>
+            <a href="settings.html" class="sidebar-settings ">
+                <div class="settings-left">
+                    <i class="fa-solid fa-border-all nav-icon"></i>
+                    <span>Вибір налаштування</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="header">
+                <nav class="top-nav">
+                    <a href="index.html" class="top-nav-active">
+                        <span>Все</span>
+                        <div class="active-dot"></div>
+                    </a>
+                    <a href="cricket.html">Крикет</a>
+                    <a href="football.html">Футбол</a>
+                    <a href="tennis.html">Теніс</a>
+                    <a href="golf.html">Гольф</a>
+                    <a href="volleyball.html">Волейбол</a>
+                    <a href="formula1.html">Формула 1</a>
+                    <a href="hockey.html">Хокей</a>
+                    <a href="other.html">Інше</a>
+                </nav>
+<div class="search-box">
+    <input type="text" placeholder="Пошук...">
+    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+</div>
+            </header>
+
+            <section class="news-section">
+                <h2 class="news-section-title">Наш вибір</h2>
+                <div class="news-grid">
+<a href="article.html?id=stribki-magucih" class="featured-post">
+    <img src="photos/stribki-magucih.png" alt="Стрибки У Висоту. Магучіх Виграла Золото ЧС-2026, Левченко Поділила Срібло" class="featured-image">
+    <h3 class="featured-title">Стрибки У Висоту. Магучіх Виграла Золото ЧС-2026, Левченко Поділила Срібло</h3>
+    <p class="featured-excerpt">Чемпіонат світу з легкої атлетики у приміщенні проходить у Польщі.</p>
+    <span class="post-meta">• 20 Березня 2026, 14:36</span>
+</a>
+                    <div class="side-posts">
+<a href="article.html?id=turan-cristal" class="side-post">
+    <img src="photos/turan-cristal.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Туран: «Крістал Пелес фізично сильніший за нас, але ми віримо в себе»</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=table-koef-shakhtar" class="side-post">
+    <img src="photos/table-koef-shakhtar.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Таблиця коефіцієнтів. Бонус для Шахтаря: скорочено відставання від Румунії</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=bk-rivne-bronza" class="side-post">
+    <img src="photos/bk-rivne-bronza.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">БК Рівне та Харківські Соколи визначать володаря бронзових медалей</h4>
+        <span class="post-meta">PTI • 12:11</span>
+    </div>
+</a>
+<a href="article.html?id=starodubceva-buksha" class="side-post">
+    <img src="https://images.unsplash.com/photo-1583275478661-1c31970669fa?q=80&w=1200&auto=format&fit=crop" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Юлія Стародубцева – Христина Букша. Прогноз на матч WTA 1000 у Маямі</h4>
+        <span class="post-meta">PTI • 12:11</span>
+    </div>
+</a>
+<a href="article.html?id=warren-tyson" class="side-post">
+    <img src="photos/warren-tyson.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Воррен: «Тайсон отримає дуже великі гроші за бій проти Джошуа»</h4>
+        <span class="post-meta">PTI • 14:30</span>
+    </div>
+</a>
+<a href="article.html?id=yastremska-ostapenko" class="side-post">
+    <img src="https://images.unsplash.com/photo-1614743758466-e569f4791116?q=80&w=1200&auto=format&fit=crop" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Даяна Ястремська – Олена Остапенко. Прогноз на матч WTA 1000 у Маямі</h4>
+        <span class="post-meta">PTI • 14:30</span>
+    </div>
+</a>
+<a href="article.html?id=zbirna-stribky-vodu" class="side-post">
+    <img src="photos/zbirna-stribky-vodu.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Визначено склад збірної на Суперфінал Кубка світу зі стрибків у воду</h4>
+        <span class="post-meta">PTI • 15:55</span>
+    </div>
+</a>
+<a href="article.html?id=florida-edmonton" class="side-post">
+    <img src="https://images.unsplash.com/photo-1545471977-94cac22e71ed?q=80&w=1200&auto=format&fit=crop" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Флорида проти Едмонтона, битва за плей-офф Детройта, Бостона та Юти</h4>
+        <span class="post-meta">PTI • 15:55</span>
+    </div>
+</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="news-section">
+                <h2 class="news-section-title">Популярне</h2>
+                <div class="news-grid">
+<a href="article.html?id=stribki-magucih" class="featured-post">
+    <img src="photos/stribki-magucih.png" alt="Стрибки У Висоту. Магучіх Виграла Золото ЧС-2026, Левченко Поділила Срібло" class="featured-image">
+    <h3 class="featured-title">Стрибки У Висоту. Магучіх Виграла Золото ЧС-2026, Левченко Поділила Срібло</h3>
+    <p class="featured-excerpt">Чемпіонат світу з легкої атлетики у приміщенні проходить у Польщі.</p>
+    <span class="post-meta">• 20 Березня 2026, 14:36</span>
+</a>
+                    <div class="side-posts">
+<a href="article.html?id=zbirna-volleyball-vnl" class="side-post">
+    <img src="photos/zbirna-volleyball-vnl.png" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Збірна України з волейболу оголосила склад на підготовку до Ліги націй</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=proekt-warszawa-resowia" class="side-post">
+    <img src="photos/volleyball-playoff-schedule.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Проєкт Варшава – Ресовія. Матчі за бронзу чемпіонату Польщі. Трансляція</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=bk-rivne-bronza" class="side-post">
+    <img src="photos/bk-rivne-bronza.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">БК Рівне та Харківські Соколи визначать володаря бронзових медалей</h4>
+        <span class="post-meta">PTI • 12:11</span>
+    </div>
+</a>
+<a href="article.html?id=starodubceva-buksha" class="side-post">
+    <img src="https://images.unsplash.com/photo-1583275478661-1c31970669fa?q=80&w=1200&auto=format&fit=crop" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Юлія Стародубцева – Христина Букша. Прогноз на матч WTA 1000 у Маямі</h4>
+        <span class="post-meta">PTI • 12:11</span>
+    </div>
+</a>
+<a href="article.html?id=warren-tyson" class="side-post">
+    <img src="photos/warren-tyson.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Воррен: «Тайсон отримає дуже великі гроші за бій проти Джошуа»</h4>
+        <span class="post-meta">PTI • 14:30</span>
+    </div>
+</a>
+<a href="article.html?id=yastremska-ostapenko" class="side-post">
+    <img src="https://images.unsplash.com/photo-1614743758466-e569f4791116?q=80&w=1200&auto=format&fit=crop" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Даяна Ястремська – Олена Остапенко. Прогноз на матч WTA 1000 у Маямі</h4>
+        <span class="post-meta">PTI • 14:30</span>
+    </div>
+</a>
+<a href="article.html?id=zbirna-stribky-vodu" class="side-post">
+    <img src="photos/zbirna-stribky-vodu.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Визначено склад збірної на Суперфінал Кубка світу зі стрибків у воду</h4>
+        <span class="post-meta">PTI • 15:55</span>
+    </div>
+</a>
+<a href="article.html?id=florida-edmonton" class="side-post">
+    <img src="https://images.unsplash.com/photo-1545471977-94cac22e71ed?q=80&w=1200&auto=format&fit=crop" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Флорида проти Едмонтона, битва за плей-офф Детройта, Бостона та Юти</h4>
+        <span class="post-meta">PTI • 15:55</span>
+    </div>
+</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========== ПРОГНОЗИ =========== -->
+            <section class="sport-section">
+                <div class="sport-section-head">
+                    <h2 class="sport-section-title"><i class="fa-solid fa-chart-line"></i> Прогнози на тиждень</h2>
+                    <p class="sport-section-subtitle">Топ-матчі з шансами, зірковим складом і коротким розбором.</p>
+                </div>
+                <div class="predict-grid" id="predict-grid"></div>
+            </section>
+
+            <!-- =========== ГОЛОСУВАННЯ =========== -->
+            <section class="sport-section">
+                <div class="sport-section-head">
+                    <h2 class="sport-section-title"><i class="fa-solid fa-square-poll-vertical"></i> Голосування фанів</h2>
+                    <p class="sport-section-subtitle">Проголосуй за своєю версією — результати оновлюються в реальному часі.</p>
+                </div>
+                <div class="polls-grid" id="polls-grid"></div>
+            </section>
+
+            <!-- =========== ТРАНСФЕРИ =========== -->
+            <section class="sport-section">
+                <div class="sport-section-head">
+                    <h2 class="sport-section-title"><i class="fa-solid fa-right-left"></i> Останні трансфери</h2>
+                    <p class="sport-section-subtitle">Найгучніші переходи гравців останніх тижнів.</p>
+                </div>
+                <div class="transfer-list" id="transfer-list"></div>
+            </section>
+
+            <script>
+                document.addEventListener('DOMContentLoaded', () => {
+                    const imgUrl = (id, w=1200) => (!id ? '' : (/^(https?:|\/|\.{0,2}\/|photos\/)/.test(id) ? id : `https://images.unsplash.com/photo-${id}?q=80&w=${w}&auto=format&fit=crop`));
+                    const sportLabel = s => (window.SPORTS[s]||{}).label || s;
+                    const sportIcon = s => (window.SPORT_ICONS||{})[s] || 'fa-trophy';
+
+                    // ===== ПРОГНОЗИ =====
+                    const pgrid = document.getElementById('predict-grid');
+                    if (pgrid && window.PREDICTIONS) {
+                        pgrid.innerHTML = window.PREDICTIONS.map(p => {
+                            const total = p.odds.home + p.odds.draw + p.odds.away;
+                            return `
+                                <div class="predict-card">
+                                    <div class="predict-meta">
+                                        <i class="fa-solid ${sportIcon(p.sport)}"></i>
+                                        <span>${p.league}</span>
+                                        <span class="dot-sep">•</span>
+                                        <span>${p.when}</span>
+                                    </div>
+                                    <div class="predict-teams">
+                                        <div class="predict-team">
+                                            <div class="predict-team-img" style="background-image:url('${imgUrl(p.homeImg, 240)}')"></div>
+                                            <div class="predict-team-name">${p.home}</div>
+                                        </div>
+                                        <div class="predict-vs">VS</div>
+                                        <div class="predict-team">
+                                            <div class="predict-team-img" style="background-image:url('${imgUrl(p.awayImg, 240)}')"></div>
+                                            <div class="predict-team-name">${p.away}</div>
+                                        </div>
+                                    </div>
+                                    <div class="predict-bars">
+                                        <div class="predict-bar"><span class="pb-label">${p.home}</span><div class="pb-track"><div class="pb-fill home" style="width:${p.odds.home}%"></div></div><span class="pb-pct">${p.odds.home}%</span></div>
+                                        ${p.odds.draw ? `<div class="predict-bar"><span class="pb-label">Нічия</span><div class="pb-track"><div class="pb-fill draw" style="width:${p.odds.draw}%"></div></div><span class="pb-pct">${p.odds.draw}%</span></div>` : ''}
+                                        <div class="predict-bar"><span class="pb-label">${p.away}</span><div class="pb-track"><div class="pb-fill away" style="width:${p.odds.away}%"></div></div><span class="pb-pct">${p.odds.away}%</span></div>
+                                    </div>
+                                    <p class="predict-text">${p.pred}</p>
+                                    <div class="predict-stars">
+                                        <span class="predict-stars-label"><i class="fa-solid fa-star"></i> Зірки:</span>
+                                        ${p.stars.map(s => `<span class="predict-star">${s.n} <i>(${s.team})</i></span>`).join('')}
+                                    </div>
+                                </div>`;
+                        }).join('');
+                    }
+
+                    // ===== ГОЛОСУВАННЯ =====
+                    const pollKey = id => 'sd_poll_' + id;
+                    function loadPollState(p) {
+                        try {
+                            const raw = localStorage.getItem(pollKey(p.id));
+                            const st = raw ? JSON.parse(raw) : {};
+                            // initialize counts from seed if missing
+                            const counts = Object.assign({}, p.seed, st.counts || {});
+                            return { voted: st.voted || null, counts };
+                        } catch(e) { return { voted:null, counts: Object.assign({}, p.seed) }; }
+                    }
+                    function savePollState(p, st) {
+                        try { localStorage.setItem(pollKey(p.id), JSON.stringify(st)); } catch(e) {}
+                    }
+                    function renderPoll(p) {
+                        const st = loadPollState(p);
+                        const total = Object.values(st.counts).reduce((a,b) => a + b, 0);
+                        return `
+                        <div class="poll-card" data-pid="${p.id}">
+                            <h3 class="poll-question">${p.question}</h3>
+                            <div class="poll-options">
+                                ${p.options.map(o => {
+                                    const c = st.counts[o.id] || 0;
+                                    const pct = total ? Math.round(c/total*100) : 0;
+                                    const voted = st.voted === o.id;
+                                    if (st.voted) {
+                                        return `<div class="poll-option voted ${voted?'mine':''}">
+                                            <div class="poll-option-bar" style="width:${pct}%"></div>
+                                            <div class="poll-option-text"><span>${o.label}${voted?' <i class="fa-solid fa-check"></i>':''}</span><b>${pct}%</b></div>
+                                        </div>`;
+                                    }
+                                    return `<button class="poll-option" data-oid="${o.id}"><span>${o.label}</span></button>`;
+                                }).join('')}
+                            </div>
+                            <div class="poll-meta">${total.toLocaleString('uk')} голосів${st.voted ? ' • Дякуємо за ваш голос!' : ''}</div>
+                        </div>`;
+                    }
+                    function bindPoll(card, p) {
+                        card.querySelectorAll('button.poll-option').forEach(btn => {
+                            btn.addEventListener('click', () => {
+                                const oid = btn.dataset.oid;
+                                const st = loadPollState(p);
+                                if (st.voted) return;
+                                st.counts[oid] = (st.counts[oid] || 0) + 1;
+                                st.voted = oid;
+                                savePollState(p, st);
+                                const newCard = document.createElement('div');
+                                newCard.innerHTML = renderPoll(p);
+                                card.replaceWith(newCard.firstElementChild);
+                                if (window.SD) window.SD.toast('Голос зараховано!', 'success');
+                            });
+                        });
+                    }
+                    const polls = document.getElementById('polls-grid');
+                    if (polls && window.POLLS) {
+                        polls.innerHTML = window.POLLS.map(renderPoll).join('');
+                        polls.querySelectorAll('.poll-card').forEach(card => {
+                            const p = window.POLLS.find(x => x.id === card.dataset.pid);
+                            if (p) bindPoll(card, p);
+                        });
+                    }
+
+                    // ===== ТРАНСФЕРИ =====
+                    const tlist = document.getElementById('transfer-list');
+                    if (tlist && window.TRANSFERS) {
+                        tlist.innerHTML = window.TRANSFERS.map(t => `
+                            <div class="transfer-row">
+                                <div class="transfer-photo" style="background-image:url('${imgUrl(t.img, 200)}')"></div>
+                                <div class="transfer-main">
+                                    <div class="transfer-player">${t.player}</div>
+                                    <div class="transfer-route">
+                                        <span class="tr-from">${t.from}</span>
+                                        <i class="fa-solid fa-arrow-right tr-arrow"></i>
+                                        <span class="tr-to">${t.to}</span>
+                                    </div>
+                                </div>
+                                <div class="transfer-meta">
+                                    <div class="transfer-fee">${t.fee}</div>
+                                    <div class="transfer-date"><i class="fa-solid ${sportIcon(t.sport)}"></i> ${t.date}</div>
+                                </div>
+                            </div>`).join('');
+                    }
+                });
+            </script>
+
+                    <!-- ============================================================
+                 ФУТЕР САЙТУ
+                 ============================================================ -->
+            <footer class="site-footer">
+                <div class="footer-grid">
+
+                    <div class="footer-col footer-about">
+                        <a href="index.html" class="footer-logo">
+                            <i class="fa-solid fa-medal"></i>
+                            <span>Спортивний Дашборд</span>
+                        </a>
+                        <p class="footer-desc">
+                            Український інформаційний хаб про світ спорту: новини, прямі трансляції,
+                            турнірні таблиці, статистика та аналітика 8 видів спорту в одному місці.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="X / Twitter" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" class="social-link" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="#" class="social-link" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Розділи</h4>
+                        <ul class="footer-list">
+                            <li><a href="index.html">Головна</a></li>
+                            <li><a href="sport.html">Спорт</a></li>
+                            <li><a href="live.html">Трансляції</a></li>
+                            <li><a href="table.html">Таблиці</a></li>
+                            <li><a href="stats.html">Статистика</a></li>
+                            <li><a href="calendar.html">Календар</a></li>
+                            <li><a href="digest.html">Дайджест</a></li>
+                            <li><a href="bookmarks.html">Збережене</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Види спорту</h4>
+                        <ul class="footer-list">
+                            <li><a href="football.html">Футбол</a></li>
+                            <li><a href="tennis.html">Теніс</a></li>
+                            <li><a href="formula1.html">Формула 1</a></li>
+                            <li><a href="hockey.html">Хокей</a></li>
+                            <li><a href="volleyball.html">Волейбол</a></li>
+                            <li><a href="golf.html">Гольф</a></li>
+                            <li><a href="cricket.html">Крикет</a></li>
+                            <li><a href="other.html">Інше</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col footer-newsletter">
+                        <h4 class="footer-title">Підпишись на дайджест</h4>
+                        <p class="footer-newsletter-desc">
+                            Найважливіше зі світу спорту — щопонеділка на пошту. Без спаму, тільки топ-новини тижня.
+                        </p>
+                        <form class="newsletter-form" id="newsletter-form" novalidate>
+                            <input type="email" name="email" placeholder="email@example.com"
+                                   class="newsletter-input" required
+                                   autocomplete="email" aria-label="Електронна пошта">
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Підписатись</span>
+                            </button>
+                            <span class="newsletter-error" id="newsletter-error" aria-live="polite"></span>
+                        </form>
+                        <div class="footer-contacts">
+                            <a href="mailto:editor@sportsdashboard.ua"><i class="fa-solid fa-envelope"></i> editor@sportsdashboard.ua</a>
+                            <a href="tel:+380441234567"><i class="fa-solid fa-phone"></i> +380 (44) 123-45-67</a>
+                            <span><i class="fa-solid fa-location-dot"></i> Україна, Львів</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <span class="footer-copy">© 2026 Спортивний Дашборд. Усі права захищено.</span>
+                    <ul class="footer-legal">
+                        <li><a href="#">Політика конфіденційності</a></li>
+                        <li><a href="#">Умови використання</a></li>
+                        <li><a href="#">Cookie-файли</a></li>
+                        <li><a href="#">Реклама</a></li>
+                    </ul>
+                </div>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>

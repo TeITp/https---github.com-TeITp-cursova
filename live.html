@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Трансляції - Спортивний Дашборд</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="articles.js" defer></script>
+    <script src="sports-data.js" defer></script>
+    <script src="theme.js"></script>
+</head>
+<body>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <ul class="nav-list">
+                <li>
+                    <a href="index.html" class="nav-item">
+                        <i class="fa-solid fa-house nav-icon"></i>
+                        <span>Головна</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="sport.html" class="nav-item">
+                        <i class="fa-solid fa-basketball nav-icon"></i>
+                        <span>Спорт</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="live.html" class="nav-item active">
+                        <i class="fa-solid fa-play nav-icon"></i>
+                        <span>Трансляції</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="table.html" class="nav-item">
+                        <i class="fa-regular fa-calendar-days nav-icon"></i>
+                        <span>Таблиця</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="stats.html" class="nav-item">
+                        <i class="fa-solid fa-chart-simple nav-icon"></i>
+                        <span>Статистика</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="calendar.html" class="nav-item">
+                        <i class="fa-regular fa-calendar nav-icon"></i>
+                        <span>Календар</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="digest.html" class="nav-item">
+                        <i class="fa-solid fa-newspaper nav-icon"></i>
+                        <span>Дайджест</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="bookmarks.html" class="nav-item">
+                        <i class="fa-regular fa-bookmark nav-icon"></i>
+                        <span>Збережене</span>
+                    </a>
+                </li>
+            </ul>
+            <a href="settings.html" class="sidebar-settings ">
+                <div class="settings-left">
+                    <i class="fa-solid fa-border-all nav-icon"></i>
+                    <span>Вибір налаштування</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="header white-card">
+                <nav class="top-nav">
+                    <a href="index.html" class="top-nav-active">
+                        <span>Все</span>
+                        <div class="active-dot"></div>
+                    </a>
+                    <a href="cricket.html">Крикет</a>
+                    <a href="football.html">Футбол</a>
+                    <a href="tennis.html">Теніс</a>
+                    <a href="golf.html">Гольф</a>
+                    <a href="volleyball.html">Волейбол</a>
+                    <a href="formula1.html">Формула 1</a>
+                    <a href="hockey.html">Хокей</a>
+                    <a href="other.html">Інше</a>
+                </nav>
+<div class="search-box">
+    <input type="text" placeholder="Пошук...">
+    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+</div>
+            </header>
+
+            <div class="page-hero">
+                <h1 class="page-hero-title">Прямі трансляції</h1>
+                <p class="page-hero-subtitle">Наживо по всіх видах спорту. Тисни на будь-яку картку — відкриється сторінка трансляції з деталями.</p>
+            </div>
+
+            <div class="sport-tabs" id="live-tabs"></div>
+
+            <h2 class="section-title" style="padding:0 0.5rem; margin-top:1rem">Зараз наживо</h2>
+            <div class="live-grid" id="live-grid"></div>
+
+            <h2 class="section-title" style="padding:0 0.5rem; margin-top:1.5rem">Розклад</h2>
+            <div class="schedule-list" id="schedule-list"></div>
+
+            <div class="white-card content-body" style="display:none">
+                <h2 class="section-title">Прямі трансляції (legacy)</h2>
+                
+                <div class="video-placeholder">
+                    <div class="play-button">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                </div>
+
+                <h2 class="section-title mt-4">Розклад</h2>
+                
+                <div class="schedule-slider">
+                    <button class="slider-arrow-outline"><i class="fa-solid fa-arrow-left"></i></button>
+                    
+                    <div class="slider-dates">
+                        <div class="date-item"><span class="day-name">Понеділок</span><span class="day-number">27/04</span></div>
+                        <div class="date-item"><span class="day-name">Вівторок</span><span class="day-number">28/04</span></div>
+                        <div class="date-item"><span class="day-name">Середа</span><span class="day-number">29/04</span></div>
+                        <div class="date-item"><span class="day-name">Четвер</span><span class="day-number">30/04</span></div>
+                        <div class="date-item"><span class="day-name">П'ятниця</span><span class="day-number">01/05</span></div>
+                        <div class="date-item"><span class="day-name">Субота</span><span class="day-number">02/05</span></div>
+                        <div class="date-item"><span class="day-name">Неділя</span><span class="day-number">03/05</span></div>
+                    </div>
+
+                    <button class="slider-arrow-outline"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+
+                <div class="schedule-list">
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">17:55</span>
+                            <span class="date">30.04.2026</span>
+                        </div>
+                        <div class="schedule-desc">Баскетбол. Чоловіки. Суперліга GGBET. Фінальна серія. Матч №2. Київ-Баскет - Дніпро</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">19:35</span>
+                            <span class="date">30.04.2026</span>
+                        </div>
+                        <div class="schedule-desc">Стрибки у воду. Кубок світу. Суперфінал. Вишка 10 м. Жінки. Синхронні стрибки</div>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+                document.addEventListener('DOMContentLoaded', () => {
+                    const tabsEl = document.getElementById('live-tabs');
+                    const gridEl = document.getElementById('live-grid');
+                    const schedEl = document.getElementById('schedule-list');
+                    const TABS = [{k:'all', i:'fa-fire', l:'Всі'}, {k:'football',i:'fa-futbol',l:'Футбол'}, {k:'basketball',i:'fa-basketball',l:'Баскетбол'}, {k:'volleyball',i:'fa-volleyball',l:'Волейбол'}, {k:'tennis',i:'fa-baseball-bat-ball',l:'Теніс'}, {k:'formula1',i:'fa-flag-checkered',l:'Формула 1'}, {k:'hockey',i:'fa-hockey-puck',l:'Хокей'}, {k:'cricket',i:'fa-baseball',l:'Крикет'}];
+                    let active = 'all';
+                    function imgUrl(id){if(!id)return '';return /^(https?:|\/|\.{0,2}\/|photos\/)/.test(id) ? id : `https://images.unsplash.com/photo-${id}?q=80&w=900&auto=format&fit=crop`;}
+                    function sportLabel(s){return (window.SPORTS[s]||{}).label || s;}
+                    function sportIcon(s){return (window.SPORT_ICONS||{})[s] || 'fa-trophy';}
+                    function render(){
+                        tabsEl.innerHTML = TABS.map(t => `<button class="sport-tab ${t.k===active?'active':''}" data-sport="${t.k}"><i class="fa-solid ${t.i}"></i>${t.l}</button>`).join('');
+                        tabsEl.querySelectorAll('.sport-tab').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.sport;render();}));
+                        const items = (window.LIVE.current||[]).filter(x => active==='all' || x.sport===active);
+                        if (!items.length) { gridEl.innerHTML = '<div class="empty-state">Зараз немає трансляцій у цій категорії</div>'; }
+                        else gridEl.innerHTML = items.map(b => `
+                            <a class="live-card" href="broadcast.html?id=${b.id}">
+                                <div class="live-card-thumb" style="background-image:url('${imgUrl(b.thumb)}')">
+                                    <div class="live-badge-on-card"><span class="live-pulse"></span>LIVE</div>
+                                    <div class="live-viewers"><i class="fa-solid fa-eye"></i> ${b.viewers}</div>
+                                </div>
+                                <div class="live-card-body">
+                                    <div class="live-card-meta"><i class="fa-solid ${sportIcon(b.sport)}"></i> ${sportLabel(b.sport)} • ${b.league}</div>
+                                    <div class="live-card-title">${b.home} <span class="live-vs">vs</span> ${b.away}</div>
+                                    <div class="live-card-score">${b.score} <span class="live-period">${b.period}</span></div>
+                                </div>
+                            </a>`).join('');
+
+                        const blocks = (window.LIVE.schedule||[]).map(day => {
+                            const filt = day.items.filter(x => active==='all' || x.sport===active);
+                            if (!filt.length) return '';
+                            const items = filt.map(it => `
+                                <a class="schedule-row" href="broadcast.html?date=${encodeURIComponent(day.date)}&time=${encodeURIComponent(it.time)}&sport=${it.sport}&home=${encodeURIComponent(it.home)}&away=${encodeURIComponent(it.away)}&league=${encodeURIComponent(it.league)}">
+                                    <div class="schedule-time">
+                                        <span class="time">${it.time}</span>
+                                        <span class="date">${day.date}</span>
+                                    </div>
+                                    <div class="schedule-sport"><i class="fa-solid ${sportIcon(it.sport)}"></i> ${sportLabel(it.sport)}</div>
+                                    <div class="schedule-league">${it.league}</div>
+                                    <div class="schedule-match">${it.home}${it.away?` — ${it.away}`:''}</div>
+                                    <div class="schedule-cta"><i class="fa-solid fa-chevron-right"></i></div>
+                                </a>`).join('');
+                            return `<div class="schedule-day"><h3 class="schedule-day-title">${day.date}</h3>${items}</div>`;
+                        }).join('');
+                        schedEl.innerHTML = blocks || '<div class="empty-state">Розклад порожній</div>';
+                    }
+                    render();
+                });
+            </script>
+                    <!-- ============================================================
+                 ФУТЕР САЙТУ
+                 ============================================================ -->
+            <footer class="site-footer">
+                <div class="footer-grid">
+
+                    <div class="footer-col footer-about">
+                        <a href="index.html" class="footer-logo">
+                            <i class="fa-solid fa-medal"></i>
+                            <span>Спортивний Дашборд</span>
+                        </a>
+                        <p class="footer-desc">
+                            Український інформаційний хаб про світ спорту: новини, прямі трансляції,
+                            турнірні таблиці, статистика та аналітика 8 видів спорту в одному місці.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="X / Twitter" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" class="social-link" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="#" class="social-link" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Розділи</h4>
+                        <ul class="footer-list">
+                            <li><a href="index.html">Головна</a></li>
+                            <li><a href="sport.html">Спорт</a></li>
+                            <li><a href="live.html">Трансляції</a></li>
+                            <li><a href="table.html">Таблиці</a></li>
+                            <li><a href="stats.html">Статистика</a></li>
+                            <li><a href="calendar.html">Календар</a></li>
+                            <li><a href="digest.html">Дайджест</a></li>
+                            <li><a href="bookmarks.html">Збережене</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Види спорту</h4>
+                        <ul class="footer-list">
+                            <li><a href="football.html">Футбол</a></li>
+                            <li><a href="tennis.html">Теніс</a></li>
+                            <li><a href="formula1.html">Формула 1</a></li>
+                            <li><a href="hockey.html">Хокей</a></li>
+                            <li><a href="volleyball.html">Волейбол</a></li>
+                            <li><a href="golf.html">Гольф</a></li>
+                            <li><a href="cricket.html">Крикет</a></li>
+                            <li><a href="other.html">Інше</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col footer-newsletter">
+                        <h4 class="footer-title">Підпишись на дайджест</h4>
+                        <p class="footer-newsletter-desc">
+                            Найважливіше зі світу спорту — щопонеділка на пошту. Без спаму, тільки топ-новини тижня.
+                        </p>
+                        <form class="newsletter-form" id="newsletter-form" novalidate>
+                            <input type="email" name="email" placeholder="email@example.com"
+                                   class="newsletter-input" required
+                                   autocomplete="email" aria-label="Електронна пошта">
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Підписатись</span>
+                            </button>
+                            <span class="newsletter-error" id="newsletter-error" aria-live="polite"></span>
+                        </form>
+                        <div class="footer-contacts">
+                            <a href="mailto:editor@sportsdashboard.ua"><i class="fa-solid fa-envelope"></i> editor@sportsdashboard.ua</a>
+                            <a href="tel:+380441234567"><i class="fa-solid fa-phone"></i> +380 (44) 123-45-67</a>
+                            <span><i class="fa-solid fa-location-dot"></i> Україна, Львів</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <span class="footer-copy">© 2026 Спортивний Дашборд. Усі права захищено.</span>
+                    <ul class="footer-legal">
+                        <li><a href="#">Політика конфіденційності</a></li>
+                        <li><a href="#">Умови використання</a></li>
+                        <li><a href="#">Cookie-файли</a></li>
+                        <li><a href="#">Реклама</a></li>
+                    </ul>
+                </div>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>

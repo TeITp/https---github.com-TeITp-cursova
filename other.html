@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інше - Спортивний Дашборд</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="articles.js" defer></script>
+    <script src="theme.js"></script>
+</head>
+<body>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <ul class="nav-list">
+                <li>
+                    <a href="index.html" class="nav-item">
+                        <i class="fa-solid fa-house nav-icon"></i>
+                        <span>Головна</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="sport.html" class="nav-item">
+                        <i class="fa-solid fa-basketball nav-icon"></i>
+                        <span>Спорт</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="live.html" class="nav-item">
+                        <i class="fa-solid fa-play nav-icon"></i>
+                        <span>Трансляції</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="table.html" class="nav-item">
+                        <i class="fa-regular fa-calendar-days nav-icon"></i>
+                        <span>Таблиця</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="stats.html" class="nav-item">
+                        <i class="fa-solid fa-chart-simple nav-icon"></i>
+                        <span>Статистика</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="calendar.html" class="nav-item">
+                        <i class="fa-regular fa-calendar nav-icon"></i>
+                        <span>Календар</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="digest.html" class="nav-item">
+                        <i class="fa-solid fa-newspaper nav-icon"></i>
+                        <span>Дайджест</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="bookmarks.html" class="nav-item">
+                        <i class="fa-regular fa-bookmark nav-icon"></i>
+                        <span>Збережене</span>
+                    </a>
+                </li>
+            </ul>
+            <a href="settings.html" class="sidebar-settings ">
+                <div class="settings-left">
+                    <i class="fa-solid fa-border-all nav-icon"></i>
+                    <span>Вибір налаштування</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="header">
+                <nav class="top-nav">
+                    <a href="index.html">Все</a>
+                    <a href="cricket.html">Крикет</a>
+                    <a href="football.html">Футбол</a>
+                    <a href="tennis.html">Теніс</a>
+                    <a href="golf.html">Гольф</a>
+                    <a href="volleyball.html">Волейбол</a>
+                    <a href="formula1.html">Формула 1</a>
+                    <a href="hockey.html">Хокей</a>
+                    <a href="other.html" class="top-nav-active">
+                        <span>Інше</span>
+                        <div class="active-dot"></div>
+                    </a>
+                </nav>
+<div class="search-box">
+    <input type="text" placeholder="Пошук...">
+    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+</div>
+            </header>
+
+            <div class="sport-hero">
+                <i class="fa-solid fa-trophy sport-hero-icon"></i>
+                <div class="sport-hero-text">
+                    <div class="sport-hero-eyebrow">Інші види спорту</div>
+                    <h1 class="sport-hero-title">Все інше</h1>
+                    <p class="sport-hero-subtitle">Бокс, ММА, легка атлетика, плавання, велоспорт та інше.</p>
+                </div>
+            </div>
+
+            <div class="matches-section">
+                <div class="matches-wrapper hide-scrollbar">
+<div class="match-card">
+    <div class="match-header">
+        <span>Бокс | WBC</span>
+        <div class="live-badge">
+            <span>Пряма Трансляція</span>
+            <div class="live-pulse"></div>
+        </div>
+    </div>
+    <div class="match-body">
+        <div class="teams-container">
+            <div class="team-row">
+                <div class="team-logo logo-red">У</div>
+                <span class="team-name">Усик</span>
+                <span class="team-score">10</span>
+            </div>
+            <div class="team-row">
+                <div class="team-logo logo-blue">Ф</div>
+                <span class="team-name">Ф'юрі</span>
+                <span class="team-score">9</span>
+            </div>
+        </div>
+        <div class="match-status">
+            <div class="match-period">10 раунд</div>
+            <div class="match-result">10 : 9</div>
+        </div>
+    </div>
+</div>
+<div class="match-card">
+    <div class="match-header">
+        <span>ММА | UFC 308</span>
+    </div>
+    <div class="match-body">
+        <div class="teams-container">
+            <div class="team-row">
+                <div class="team-logo logo-orange">M</div>
+                <span class="team-name">Махачев</span>
+                <span class="team-score">5</span>
+            </div>
+            <div class="team-row">
+                <div class="team-logo logo-yellow">V</div>
+                <span class="team-name">Волкановскі</span>
+                <span class="team-score">3</span>
+            </div>
+        </div>
+        <div class="match-status">
+            <div class="match-period">Завершено</div>
+            <div class="match-result">5 : 3</div>
+        </div>
+    </div>
+</div>
+<div class="match-card">
+    <div class="match-header">
+        <span>Легка атлетика | ЧС</span>
+        <div class="live-badge">
+            <span>Пряма Трансляція</span>
+            <div class="live-pulse"></div>
+        </div>
+    </div>
+    <div class="match-body">
+        <div class="teams-container">
+            <div class="team-row">
+                <div class="team-logo logo-pink">М</div>
+                <span class="team-name">Магучіх</span>
+                <span class="team-score">2.06</span>
+            </div>
+            <div class="team-row">
+                <div class="team-logo logo-green-light">Л</div>
+                <span class="team-name">Левченко</span>
+                <span class="team-score">2.04</span>
+            </div>
+        </div>
+        <div class="match-status">
+            <div class="match-period">Стрибки у висоту</div>
+            <div class="match-result">2.06 : 2.04</div>
+        </div>
+    </div>
+</div>
+<div class="match-card">
+    <div class="match-header">
+        <span>Плавання | Кубок світу</span>
+    </div>
+    <div class="match-body">
+        <div class="teams-container">
+            <div class="team-row">
+                <div class="team-logo logo-blue-light">Ш</div>
+                <span class="team-name">Шевченко</span>
+                <span class="team-score">1</span>
+            </div>
+            <div class="team-row">
+                <div class="team-logo logo-purple">С</div>
+                <span class="team-name">Сурков</span>
+                <span class="team-score">2</span>
+            </div>
+        </div>
+        <div class="match-status">
+            <div class="match-period">100 м</div>
+            <div class="match-result">1 : 2</div>
+        </div>
+    </div>
+</div>
+                </div>
+                <div class="matches-nav">
+                    <button class="nav-arrow"><i class="fa-solid fa-arrow-right"></i></button>
+                    <div class="nav-divider"></div>
+                    <button class="nav-arrow disabled"><i class="fa-solid fa-arrow-left"></i></button>
+                </div>
+            </div>
+
+            <section class="news-section">
+                <h2 class="news-section-title">Наш вибір — Інше</h2>
+                <div class="news-grid">
+<a href="article.html?id=stribki-magucih" class="featured-post">
+    <img src="photos/stribki-magucih.png" alt="Стрибки У Висоту. Магучіх Виграла Золото ЧС-2026, Левченко Поділила Срібло" class="featured-image">
+    <h3 class="featured-title">Стрибки У Висоту. Магучіх Виграла Золото ЧС-2026, Левченко Поділила Срібло</h3>
+    <p class="featured-excerpt">Чемпіонат світу з легкої атлетики у приміщенні проходить у Польщі.</p>
+    <span class="post-meta">• 20 Березня 2026, 14:36</span>
+</a>
+                    <div class="side-posts">
+<a href="article.html?id=other-usyk-fury" class="side-post">
+    <img src="photos/other-usyk-fury.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Усик – Ф'юрі: поєдинок-реванш за чемпіонський пояс</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=warren-tyson" class="side-post">
+    <img src="photos/warren-tyson.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Воррен: «Тайсон отримає дуже великі гроші за бій проти Джошуа»</h4>
+        <span class="post-meta">PTI • 14:30</span>
+    </div>
+</a>
+<a href="article.html?id=zbirna-stribky-vodu" class="side-post">
+    <img src="photos/zbirna-stribky-vodu.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Визначено склад збірної на Суперфінал Кубка світу зі стрибків у воду</h4>
+        <span class="post-meta">PTI • 15:55</span>
+    </div>
+</a>
+<a href="article.html?id=other-ufc-308" class="side-post">
+    <img src="photos/other-ufc-308.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">UFC 308: Махачев захистив титул легкої ваги</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=other-tour-de-france" class="side-post">
+    <img src="photos/other-tour-de-france.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Велоспорт: Тур де Франс 2026 анонсував маршрут</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=other-chess-berlin" class="side-post">
+    <img src="https://images.unsplash.com/photo-1560174038-da43ac74f01b?q=80&w=1200&auto=format&fit=crop" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Шахи: український гросмейстер виграв турнір у Берліні</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=other-gymnastics-ukraine" class="side-post">
+    <img src="photos/other-gymnastics-ukraine.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Гімнастика: збірна України виборола 5 медалей на ЧЄ</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=other-week-moments" class="side-post">
+    <img src="photos/other-week-moments.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Топ-10 моментів інших видів спорту цього тижня</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+                    </div>
+                </div>
+            </section>
+
+            <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const allMatchSections = document.querySelectorAll('.matches-section');
+        allMatchSections.forEach(section => {
+            const container = section.querySelector('.matches-wrapper');
+            const btnRight = section.querySelector('.fa-arrow-right')?.parentElement;
+            const btnLeft = section.querySelector('.fa-arrow-left')?.parentElement;
+            if (container && btnRight && btnLeft) {
+                const scrollAmount = 300;
+                btnRight.addEventListener('click', () => container.scrollBy({ left: scrollAmount, behavior: 'smooth' }));
+                btnLeft.addEventListener('click', () => container.scrollBy({ left: -scrollAmount, behavior: 'smooth' }));
+                container.addEventListener('scroll', () => {
+                    if (container.scrollLeft <= 0) btnLeft.classList.add('disabled'); else btnLeft.classList.remove('disabled');
+                    if (container.scrollLeft + container.clientWidth >= container.scrollWidth - 1) btnRight.classList.add('disabled'); else btnRight.classList.remove('disabled');
+                });
+            }
+        });
+    });
+</script>
+                    <!-- ============================================================
+                 ФУТЕР САЙТУ
+                 ============================================================ -->
+            <footer class="site-footer">
+                <div class="footer-grid">
+
+                    <div class="footer-col footer-about">
+                        <a href="index.html" class="footer-logo">
+                            <i class="fa-solid fa-medal"></i>
+                            <span>Спортивний Дашборд</span>
+                        </a>
+                        <p class="footer-desc">
+                            Український інформаційний хаб про світ спорту: новини, прямі трансляції,
+                            турнірні таблиці, статистика та аналітика 8 видів спорту в одному місці.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="X / Twitter" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" class="social-link" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="#" class="social-link" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Розділи</h4>
+                        <ul class="footer-list">
+                            <li><a href="index.html">Головна</a></li>
+                            <li><a href="sport.html">Спорт</a></li>
+                            <li><a href="live.html">Трансляції</a></li>
+                            <li><a href="table.html">Таблиці</a></li>
+                            <li><a href="stats.html">Статистика</a></li>
+                            <li><a href="calendar.html">Календар</a></li>
+                            <li><a href="digest.html">Дайджест</a></li>
+                            <li><a href="bookmarks.html">Збережене</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Види спорту</h4>
+                        <ul class="footer-list">
+                            <li><a href="football.html">Футбол</a></li>
+                            <li><a href="tennis.html">Теніс</a></li>
+                            <li><a href="formula1.html">Формула 1</a></li>
+                            <li><a href="hockey.html">Хокей</a></li>
+                            <li><a href="volleyball.html">Волейбол</a></li>
+                            <li><a href="golf.html">Гольф</a></li>
+                            <li><a href="cricket.html">Крикет</a></li>
+                            <li><a href="other.html">Інше</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col footer-newsletter">
+                        <h4 class="footer-title">Підпишись на дайджест</h4>
+                        <p class="footer-newsletter-desc">
+                            Найважливіше зі світу спорту — щопонеділка на пошту. Без спаму, тільки топ-новини тижня.
+                        </p>
+                        <form class="newsletter-form" id="newsletter-form" novalidate>
+                            <input type="email" name="email" placeholder="email@example.com"
+                                   class="newsletter-input" required
+                                   autocomplete="email" aria-label="Електронна пошта">
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Підписатись</span>
+                            </button>
+                            <span class="newsletter-error" id="newsletter-error" aria-live="polite"></span>
+                        </form>
+                        <div class="footer-contacts">
+                            <a href="mailto:editor@sportsdashboard.ua"><i class="fa-solid fa-envelope"></i> editor@sportsdashboard.ua</a>
+                            <a href="tel:+380441234567"><i class="fa-solid fa-phone"></i> +380 (44) 123-45-67</a>
+                            <span><i class="fa-solid fa-location-dot"></i> Україна, Львів</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <span class="footer-copy">© 2026 Спортивний Дашборд. Усі права захищено.</span>
+                    <ul class="footer-legal">
+                        <li><a href="#">Політика конфіденційності</a></li>
+                        <li><a href="#">Умови використання</a></li>
+                        <li><a href="#">Cookie-файли</a></li>
+                        <li><a href="#">Реклама</a></li>
+                    </ul>
+                </div>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>

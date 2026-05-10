@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статистика - Спортивний Дашборд</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="articles.js" defer></script>
+    <script src="sports-data.js" defer></script>
+    <script src="theme.js"></script>
+</head>
+<body>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <ul class="nav-list">
+                <li>
+                    <a href="index.html" class="nav-item">
+                        <i class="fa-solid fa-house nav-icon"></i>
+                        <span>Головна</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="sport.html" class="nav-item">
+                        <i class="fa-solid fa-basketball nav-icon"></i>
+                        <span>Спорт</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="live.html" class="nav-item">
+                        <i class="fa-solid fa-play nav-icon"></i>
+                        <span>Трансляції</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="table.html" class="nav-item">
+                        <i class="fa-regular fa-calendar-days nav-icon"></i>
+                        <span>Таблиця</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="stats.html" class="nav-item active">
+                        <i class="fa-solid fa-chart-simple nav-icon"></i>
+                        <span>Статистика</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="calendar.html" class="nav-item">
+                        <i class="fa-regular fa-calendar nav-icon"></i>
+                        <span>Календар</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="digest.html" class="nav-item">
+                        <i class="fa-solid fa-newspaper nav-icon"></i>
+                        <span>Дайджест</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="bookmarks.html" class="nav-item">
+                        <i class="fa-regular fa-bookmark nav-icon"></i>
+                        <span>Збережене</span>
+                    </a>
+                </li>
+            </ul>
+            <a href="settings.html" class="sidebar-settings ">
+                <div class="settings-left">
+                    <i class="fa-solid fa-border-all nav-icon"></i>
+                    <span>Вибір налаштування</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="header white-card">
+                <nav class="top-nav">
+                    <a href="index.html" class="top-nav-active">
+                        <span>Все</span>
+                        <div class="active-dot"></div>
+                    </a>
+                    <a href="cricket.html">Крикет</a>
+                    <a href="football.html">Футбол</a>
+                    <a href="tennis.html">Теніс</a>
+                    <a href="golf.html">Гольф</a>
+                    <a href="volleyball.html">Волейбол</a>
+                    <a href="formula1.html">Формула 1</a>
+                    <a href="hockey.html">Хокей</a>
+                    <a href="other.html">Інше</a>
+                </nav>
+<div class="search-box">
+    <input type="text" placeholder="Пошук...">
+    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+</div>
+            </header>
+
+            <div class="page-hero">
+                <h1 class="page-hero-title">Статистика</h1>
+                <p class="page-hero-subtitle">Рейтинги гравців, бомбардири, асистенти та лідери в основних видах спорту.</p>
+            </div>
+
+            <div class="sport-tabs" id="sport-tabs"></div>
+            <div class="stats-categories" id="stat-cats"></div>
+            <div id="stat-table"></div>
+            <div style="display:none">
+            <div class="stats-filters">
+                <div class="filter-pill active">Найбільше очків</div>
+                <div class="filter-pill">Найкращі атакуючі</div>
+                <div class="filter-pill">Найкращі блокуючі</div>
+                <div class="filter-pill">Найкращі подаючі</div>
+            </div>
+
+            <div class="white-card stats-table-wrapper">
+                <table class="stats-table">
+                    <thead>
+                        <tr>
+                            <th>Ранг</th>
+                            <th>Ім'я</th>
+                            <th>Команда</th>
+                            <th>Очок</th>
+                            <th>Очок в атаці</th>
+                            <th>Блок</th>
+                            <th>Подача</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td class="font-bold">Реггерс</td><td>МІЛ</td><td class="font-bold">595</td><td>509</td><td>37</td><td>49</td></tr>
+                        <tr><td>2</td><td class="font-bold">А. Ніколов</td><td>ЧВА</td><td class="font-bold">594</td><td>486</td><td>40</td><td>68</td></tr>
+                        <tr><td>3</td><td class="font-bold">Кейта</td><td>ВЕР</td><td class="font-bold">466</td><td>389</td><td>22</td><td>55</td></tr>
+                        <tr><td>4</td><td class="font-bold">Бухеггер</td><td>МОД</td><td class="font-bold">432</td><td>312</td><td>34</td><td>86</td></tr>
+                        <tr><td>5</td><td class="font-bold">Реггерс</td><td>МІЛ</td><td class="font-bold">595</td><td>509</td><td>37</td><td>49</td></tr>
+                        <tr><td>6</td><td class="font-bold">А. Ніколов</td><td>ЧВА</td><td class="font-bold">594</td><td>486</td><td>40</td><td>68</td></tr>
+                        <tr><td>7</td><td class="font-bold">Кейта</td><td>ВЕР</td><td class="font-bold">466</td><td>389</td><td>22</td><td>55</td></tr>
+                        <tr><td>8</td><td class="font-bold">Бухеггер</td><td>МОД</td><td class="font-bold">432</td><td>312</td><td>34</td><td>86</td></tr>
+                        <tr><td>9</td><td class="font-bold">Реггерс</td><td>МІЛ</td><td class="font-bold">595</td><td>509</td><td>37</td><td>49</td></tr>
+                        <tr><td>10</td><td class="font-bold">А. Ніколов</td><td>ЧВА</td><td class="font-bold">594</td><td>486</td><td>40</td><td>68</td></tr>
+                        <tr><td>11</td><td class="font-bold">Кейта</td><td>ВЕР</td><td class="font-bold">466</td><td>389</td><td>22</td><td>55</td></tr>
+                        <tr><td>12</td><td class="font-bold">Бухеггер</td><td>МОД</td><td class="font-bold">432</td><td>312</td><td>34</td><td>86</td></tr>
+                        <tr><td>13</td><td class="font-bold">Реггерс</td><td>МІЛ</td><td class="font-bold">595</td><td>509</td><td>37</td><td>49</td></tr>
+                        <tr><td>14</td><td class="font-bold">А. Ніколов</td><td>ЧВА</td><td class="font-bold">594</td><td>486</td><td>40</td><td>68</td></tr>
+                        <tr><td>15</td><td class="font-bold">Кейта</td><td>ВЕР</td><td class="font-bold">466</td><td>389</td><td>22</td><td>55</td></tr>
+                        <tr><td>16</td><td class="font-bold">Бухеггер</td><td>МОД</td><td class="font-bold">432</td><td>312</td><td>34</td><td>86</td></tr>
+                        <tr><td>17</td><td class="font-bold">Реггерс</td><td>МІЛ</td><td class="font-bold">595</td><td>509</td><td>37</td><td>49</td></tr>
+                        <tr><td>18</td><td class="font-bold">А. Ніколов</td><td>ЧВА</td><td class="font-bold">594</td><td>486</td><td>40</td><td>68</td></tr>
+                        <tr><td>19</td><td class="font-bold">Кейта</td><td>ВЕР</td><td class="font-bold">466</td><td>389</td><td>22</td><td>55</td></tr>
+                        <tr><td>20</td><td class="font-bold">Бухеггер</td><td>МОД</td><td class="font-bold">432</td><td>312</td><td>34</td><td>86</td></tr>
+                    </tbody>
+                </table>
+            </div></div>
+
+                    <!-- ============================================================
+                 ФУТЕР САЙТУ
+                 ============================================================ -->
+            <footer class="site-footer">
+                <div class="footer-grid">
+
+                    <div class="footer-col footer-about">
+                        <a href="index.html" class="footer-logo">
+                            <i class="fa-solid fa-medal"></i>
+                            <span>Спортивний Дашборд</span>
+                        </a>
+                        <p class="footer-desc">
+                            Український інформаційний хаб про світ спорту: новини, прямі трансляції,
+                            турнірні таблиці, статистика та аналітика 8 видів спорту в одному місці.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="X / Twitter" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" class="social-link" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="#" class="social-link" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Розділи</h4>
+                        <ul class="footer-list">
+                            <li><a href="index.html">Головна</a></li>
+                            <li><a href="sport.html">Спорт</a></li>
+                            <li><a href="live.html">Трансляції</a></li>
+                            <li><a href="table.html">Таблиці</a></li>
+                            <li><a href="stats.html">Статистика</a></li>
+                            <li><a href="calendar.html">Календар</a></li>
+                            <li><a href="digest.html">Дайджест</a></li>
+                            <li><a href="bookmarks.html">Збережене</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Види спорту</h4>
+                        <ul class="footer-list">
+                            <li><a href="football.html">Футбол</a></li>
+                            <li><a href="tennis.html">Теніс</a></li>
+                            <li><a href="formula1.html">Формула 1</a></li>
+                            <li><a href="hockey.html">Хокей</a></li>
+                            <li><a href="volleyball.html">Волейбол</a></li>
+                            <li><a href="golf.html">Гольф</a></li>
+                            <li><a href="cricket.html">Крикет</a></li>
+                            <li><a href="other.html">Інше</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col footer-newsletter">
+                        <h4 class="footer-title">Підпишись на дайджест</h4>
+                        <p class="footer-newsletter-desc">
+                            Найважливіше зі світу спорту — щопонеділка на пошту. Без спаму, тільки топ-новини тижня.
+                        </p>
+                        <form class="newsletter-form" id="newsletter-form" novalidate>
+                            <input type="email" name="email" placeholder="email@example.com"
+                                   class="newsletter-input" required
+                                   autocomplete="email" aria-label="Електронна пошта">
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Підписатись</span>
+                            </button>
+                            <span class="newsletter-error" id="newsletter-error" aria-live="polite"></span>
+                        </form>
+                        <div class="footer-contacts">
+                            <a href="mailto:editor@sportsdashboard.ua"><i class="fa-solid fa-envelope"></i> editor@sportsdashboard.ua</a>
+                            <a href="tel:+380441234567"><i class="fa-solid fa-phone"></i> +380 (44) 123-45-67</a>
+                            <span><i class="fa-solid fa-location-dot"></i> Україна, Львів</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <span class="footer-copy">© 2026 Спортивний Дашборд. Усі права захищено.</span>
+                    <ul class="footer-legal">
+                        <li><a href="#">Політика конфіденційності</a></li>
+                        <li><a href="#">Умови використання</a></li>
+                        <li><a href="#">Cookie-файли</a></li>
+                        <li><a href="#">Реклама</a></li>
+                    </ul>
+                </div>
+            </footer>
+        </main>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Sport tabs + stat category tabs
+            const TABS = ['football','basketball','volleyball','tennis','formula1','hockey','cricket','golf'];
+            const tabsEl = document.getElementById('sport-tabs');
+            const catsEl = document.getElementById('stat-cats');
+            const tableEl = document.getElementById('stat-table');
+            let activeSport = 'football';
+            let activeStat = 0;
+            function render() {
+                tabsEl.innerHTML = TABS.map(k => {
+                    const s = window.SPORTS[k];
+                    if (!s) return '';
+                    return `<button class="sport-tab ${k===activeSport?'active':''}" data-sport="${k}"><i class="fa-solid ${s.icon}"></i>${s.label}</button>`;
+                }).join('');
+                tabsEl.querySelectorAll('.sport-tab').forEach(b => b.addEventListener('click', () => { activeSport = b.dataset.sport; activeStat = 0; render(); }));
+                const s = window.SPORTS[activeSport];
+                if (!s || !s.stats || !s.stats.length) { catsEl.innerHTML=''; tableEl.innerHTML='<div class="empty-state">Дані недоступні</div>'; return; }
+                catsEl.innerHTML = s.stats.map((st, i) => `<button class="stat-cat ${i===activeStat?'active':''}" data-i="${i}">${st.title}</button>`).join('');
+                catsEl.querySelectorAll('.stat-cat').forEach(b => b.addEventListener('click', () => { activeStat = parseInt(b.dataset.i); render(); }));
+                const stat = s.stats[activeStat];
+                const headRow = stat.cols.map(c => `<th>${c}</th>`).join('');
+                const bodyRows = stat.rows.map(r => `<tr>${r.map((c,i) => {
+                    const cls = i===0 ? 'rank-cell' : (i===1 ? 'font-bold name-cell' : '');
+                    return `<td${cls?` class="${cls}"`:''}>${c}</td>`;
+                }).join('')}</tr>`).join('');
+                tableEl.innerHTML = `<div class="standings-card"><h2 class="standings-title">${stat.title}</h2><div class="standings-table-wrap"><table class="standings-table"><thead><tr>${headRow}</tr></thead><tbody>${bodyRows}</tbody></table></div></div>`;
+            }
+            render();
+
+            const pills = document.querySelectorAll('.filter-pill');
+            const tbody = document.querySelector('.stats-table tbody');
+            pills.forEach((pill, index) => {
+                pill.addEventListener('click', () => {
+                    pills.forEach(p => p.classList.remove('active'));
+                    pill.classList.add('active');
+                    const colIndex = 3 + index;
+                    const rows = Array.from(tbody.querySelectorAll('tr'));
+                    rows.sort((a, b) => {
+                        const valA = parseInt(a.cells[colIndex].innerText) || 0;
+                        const valB = parseInt(b.cells[colIndex].innerText) || 0;
+                        return valB - valA;
+                    });
+                    rows.forEach((row, i) => {
+                        row.cells[0].innerText = i + 1;
+                        tbody.appendChild(row);
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

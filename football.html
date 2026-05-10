@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Футбол - Спортивний Дашборд</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="articles.js" defer></script>
+    <script src="theme.js"></script>
+</head>
+<body>
+
+    <div class="layout-wrapper">
+        
+        <aside class="sidebar">
+            <ul class="nav-list">
+                <li>
+                    <a href="index.html" class="nav-item">
+                        <i class="fa-solid fa-house nav-icon"></i>
+                        <span>Головна</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="sport.html" class="nav-item">
+                        <i class="fa-solid fa-basketball nav-icon"></i>
+                        <span>Спорт</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="live.html" class="nav-item">
+                        <i class="fa-solid fa-play nav-icon"></i>
+                        <span>Трансляції</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="table.html" class="nav-item">
+                        <i class="fa-regular fa-calendar-days nav-icon"></i>
+                        <span>Таблиця</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="stats.html" class="nav-item">
+                        <i class="fa-solid fa-chart-simple nav-icon"></i>
+                        <span>Статистика</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="calendar.html" class="nav-item">
+                        <i class="fa-regular fa-calendar nav-icon"></i>
+                        <span>Календар</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="digest.html" class="nav-item">
+                        <i class="fa-solid fa-newspaper nav-icon"></i>
+                        <span>Дайджест</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="bookmarks.html" class="nav-item">
+                        <i class="fa-regular fa-bookmark nav-icon"></i>
+                        <span>Збережене</span>
+                    </a>
+                </li>
+            </ul>
+            <a href="settings.html" class="sidebar-settings ">
+                <div class="settings-left">
+                    <i class="fa-solid fa-border-all nav-icon"></i>
+                    <span>Вибір налаштування</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow-icon"></i>
+            </a>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="header">
+                <nav class="top-nav">
+                    <a href="index.html">Все</a>
+                    <a href="cricket.html">Крикет</a>
+                    <a href="football.html" class="top-nav-active">
+                        <span>Футбол</span>
+                        <div class="active-dot"></div>
+                    </a>
+                    <a href="tennis.html">Теніс</a>
+                    <a href="golf.html">Гольф</a>
+                    <a href="volleyball.html">Волейбол</a>
+                    <a href="formula1.html">Формула 1</a>
+                    <a href="hockey.html">Хокей</a>
+                    <a href="other.html">Інше</a>
+                </nav>
+<div class="search-box">
+    <input type="text" placeholder="Пошук...">
+    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+</div>
+            </header>
+
+            <div class="sport-hero">
+                <i class="fa-solid fa-futbol sport-hero-icon"></i>
+                <div class="sport-hero-text">
+                    <div class="sport-hero-eyebrow">Футбол</div>
+                    <h1 class="sport-hero-title">Король спорту</h1>
+                    <p class="sport-hero-subtitle">Огляди матчів, прямі трансляції, таблиці чемпіонатів і трансфери.</p>
+                </div>
+            </div>
+
+            <div class="matches-section">
+                <div class="matches-wrapper hide-scrollbar">
+<div class="match-card">
+    <div class="match-header">
+        <span>Футбол | Ліга Чемпіонів</span>
+        <div class="live-badge">
+            <span>Пряма Трансляція</span>
+            <div class="live-pulse"></div>
+        </div>
+    </div>
+    <div class="match-body">
+        <div class="teams-container">
+            <div class="team-row">
+                <div class="team-logo logo-red">Р</div>
+                <span class="team-name">Реал Мадрид</span>
+                <span class="team-score">2</span>
+            </div>
+            <div class="team-row">
+                <div class="team-logo logo-blue">М</div>
+                <span class="team-name">Манчестер С.</span>
+                <span class="team-score">1</span>
+            </div>
+        </div>
+        <div class="match-status">
+            <div class="match-period">78'</div>
+            <div class="match-result">2 : 1</div>
+        </div>
+    </div>
+</div>
+<div class="match-card">
+    <div class="match-header">
+        <span>Футбол | АПЛ</span>
+        <div class="live-badge">
+            <span>Пряма Трансляція</span>
+            <div class="live-pulse"></div>
+        </div>
+    </div>
+    <div class="match-body">
+        <div class="teams-container">
+            <div class="team-row">
+                <div class="team-logo logo-red-light">А</div>
+                <span class="team-name">Арсенал</span>
+                <span class="team-score">3</span>
+            </div>
+            <div class="team-row">
+                <div class="team-logo logo-yellow">Л</div>
+                <span class="team-name">Ліверпуль</span>
+                <span class="team-score">2</span>
+            </div>
+        </div>
+        <div class="match-status">
+            <div class="match-period">85'</div>
+            <div class="match-result">3 : 2</div>
+        </div>
+    </div>
+</div>
+<div class="match-card">
+    <div class="match-header">
+        <span>Футбол | Ла Ліга</span>
+    </div>
+    <div class="match-body">
+        <div class="teams-container">
+            <div class="team-row">
+                <div class="team-logo logo-blue-light round">Б</div>
+                <span class="team-name">Барселона</span>
+                <span class="team-score">4</span>
+            </div>
+            <div class="team-row">
+                <div class="team-logo logo-gray round">В</div>
+                <span class="team-name">Валенсія</span>
+                <span class="team-score">0</span>
+            </div>
+        </div>
+        <div class="match-status">
+            <div class="match-period">Завершено</div>
+            <div class="match-result">4 : 0</div>
+        </div>
+    </div>
+</div>
+<div class="match-card">
+    <div class="match-header">
+        <span>Футбол | УПЛ</span>
+        <div class="live-badge">
+            <span>Пряма Трансляція</span>
+            <div class="live-pulse"></div>
+        </div>
+    </div>
+    <div class="match-body">
+        <div class="teams-container">
+            <div class="team-row">
+                <div class="team-logo logo-yellow-light">Ш</div>
+                <span class="team-name">Шахтар</span>
+                <span class="team-score">1</span>
+            </div>
+            <div class="team-row">
+                <div class="team-logo logo-blue">Д</div>
+                <span class="team-name">Динамо</span>
+                <span class="team-score">1</span>
+            </div>
+        </div>
+        <div class="match-status">
+            <div class="match-period">62'</div>
+            <div class="match-result">1 : 1</div>
+        </div>
+    </div>
+</div>
+                </div>
+                <div class="matches-nav">
+                    <button class="nav-arrow"><i class="fa-solid fa-arrow-right"></i></button>
+                    <div class="nav-divider"></div>
+                    <button class="nav-arrow disabled"><i class="fa-solid fa-arrow-left"></i></button>
+                </div>
+            </div>
+
+            <section class="news-section">
+                <h2 class="news-section-title">Наш вибір — Футбол</h2>
+                <div class="news-grid">
+<a href="article.html?id=football-real-madrid-ucl" class="featured-post">
+    <img src="photos/football-real-madrid-ucl.jpeg" alt="Реал Мадрид виграв Лігу Чемпіонів вже 16-й раз у своїй історії" class="featured-image">
+    <h3 class="featured-title">Реал Мадрид виграв Лігу Чемпіонів вже 16-й раз у своїй історії</h3>
+    <p class="featured-excerpt">Іспанський клуб переміг Манчестер Сіті 2:1 у напруженому фіналі.</p>
+    <span class="post-meta">• 20 Березня 2026, 14:36</span>
+</a>
+                    <div class="side-posts">
+<a href="article.html?id=turan-cristal" class="side-post">
+    <img src="photos/turan-cristal.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Туран: «Крістал Пелес фізично сильніший за нас, але ми віримо в себе»</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=table-koef-shakhtar" class="side-post">
+    <img src="photos/table-koef-shakhtar.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Таблиця коефіцієнтів. Бонус для Шахтаря: скорочено відставання від Румунії</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=football-mbappe-record" class="side-post">
+    <img src="photos/football-mbappe-record.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Мбаппе побив рекорд у Ла Лізі за кількістю голів за сезон</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=football-ukraine-euro" class="side-post">
+    <img src="photos/football-ukraine-euro.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Збірна України оголосила склад на Євро-2028</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=football-classico" class="side-post">
+    <img src="photos/football-classico.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Класико: де дивитися Барсу проти Реала наступної неділі</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=football-guardiola-contract" class="side-post">
+    <img src="photos/football-guardiola-contract.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Гвардіола підписав новий контракт з Манчестер Сіті до 2028</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=football-transfers-winter" class="side-post">
+    <img src="photos/football-transfers-winter.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Топ-10 трансферів зимового вікна 2026 року</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+<a href="article.html?id=football-cup-ukraine" class="side-post">
+    <img src="photos/turan-cristal.jpeg" alt="Новина" class="side-post-image">
+    <div class="side-post-info">
+        <h4 class="side-post-title">Кубок України: жеребкування 1/4 фіналу відбулося</h4>
+        <span class="post-meta">PTI • 10:15</span>
+    </div>
+</a>
+                    </div>
+                </div>
+            </section>
+
+            <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const allMatchSections = document.querySelectorAll('.matches-section');
+        allMatchSections.forEach(section => {
+            const container = section.querySelector('.matches-wrapper');
+            const btnRight = section.querySelector('.fa-arrow-right')?.parentElement;
+            const btnLeft = section.querySelector('.fa-arrow-left')?.parentElement;
+            if (container && btnRight && btnLeft) {
+                const scrollAmount = 300;
+                btnRight.addEventListener('click', () => container.scrollBy({ left: scrollAmount, behavior: 'smooth' }));
+                btnLeft.addEventListener('click', () => container.scrollBy({ left: -scrollAmount, behavior: 'smooth' }));
+                container.addEventListener('scroll', () => {
+                    if (container.scrollLeft <= 0) btnLeft.classList.add('disabled'); else btnLeft.classList.remove('disabled');
+                    if (container.scrollLeft + container.clientWidth >= container.scrollWidth - 1) btnRight.classList.add('disabled'); else btnRight.classList.remove('disabled');
+                });
+            }
+        });
+    });
+</script>
+                    <!-- ============================================================
+                 ФУТЕР САЙТУ
+                 ============================================================ -->
+            <footer class="site-footer">
+                <div class="footer-grid">
+
+                    <div class="footer-col footer-about">
+                        <a href="index.html" class="footer-logo">
+                            <i class="fa-solid fa-medal"></i>
+                            <span>Спортивний Дашборд</span>
+                        </a>
+                        <p class="footer-desc">
+                            Український інформаційний хаб про світ спорту: новини, прямі трансляції,
+                            турнірні таблиці, статистика та аналітика 8 видів спорту в одному місці.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="X / Twitter" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" class="social-link" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="#" class="social-link" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Розділи</h4>
+                        <ul class="footer-list">
+                            <li><a href="index.html">Головна</a></li>
+                            <li><a href="sport.html">Спорт</a></li>
+                            <li><a href="live.html">Трансляції</a></li>
+                            <li><a href="table.html">Таблиці</a></li>
+                            <li><a href="stats.html">Статистика</a></li>
+                            <li><a href="calendar.html">Календар</a></li>
+                            <li><a href="digest.html">Дайджест</a></li>
+                            <li><a href="bookmarks.html">Збережене</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-title">Види спорту</h4>
+                        <ul class="footer-list">
+                            <li><a href="football.html">Футбол</a></li>
+                            <li><a href="tennis.html">Теніс</a></li>
+                            <li><a href="formula1.html">Формула 1</a></li>
+                            <li><a href="hockey.html">Хокей</a></li>
+                            <li><a href="volleyball.html">Волейбол</a></li>
+                            <li><a href="golf.html">Гольф</a></li>
+                            <li><a href="cricket.html">Крикет</a></li>
+                            <li><a href="other.html">Інше</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col footer-newsletter">
+                        <h4 class="footer-title">Підпишись на дайджест</h4>
+                        <p class="footer-newsletter-desc">
+                            Найважливіше зі світу спорту — щопонеділка на пошту. Без спаму, тільки топ-новини тижня.
+                        </p>
+                        <form class="newsletter-form" id="newsletter-form" novalidate>
+                            <input type="email" name="email" placeholder="email@example.com"
+                                   class="newsletter-input" required
+                                   autocomplete="email" aria-label="Електронна пошта">
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Підписатись</span>
+                            </button>
+                            <span class="newsletter-error" id="newsletter-error" aria-live="polite"></span>
+                        </form>
+                        <div class="footer-contacts">
+                            <a href="mailto:editor@sportsdashboard.ua"><i class="fa-solid fa-envelope"></i> editor@sportsdashboard.ua</a>
+                            <a href="tel:+380441234567"><i class="fa-solid fa-phone"></i> +380 (44) 123-45-67</a>
+                            <span><i class="fa-solid fa-location-dot"></i> Україна, Львів</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <span class="footer-copy">© 2026 Спортивний Дашборд. Усі права захищено.</span>
+                    <ul class="footer-legal">
+                        <li><a href="#">Політика конфіденційності</a></li>
+                        <li><a href="#">Умови використання</a></li>
+                        <li><a href="#">Cookie-файли</a></li>
+                        <li><a href="#">Реклама</a></li>
+                    </ul>
+                </div>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
